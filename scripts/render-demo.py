@@ -27,7 +27,14 @@ for idx,c in enumerate(old):
  if idx not in ids and (x0<94 or y0<30 or y1>517 or not .75<w/h<1.35 or c['area']<35 or c['density']>.86):continue
  circ=nearest(c['box']);cx,cy=center(circ['box']);ox,oy=(x0+x1-1)/2*sx,(y0+y1-1)/2*sy
  if (cx-ox)**2+(cy-oy)**2<28**2:chosen[circ['name']]=circ
-windows={n:nearest(old[i]['box']) for n,(i,v) in selected.items()}
+# Bind city names to the reviewed vector apertures, not nearest scan detections.
+window_objects = {
+ 'Budapest':'Object 2123', 'Győr':'Object 2045', 'Pécs':'Object 2106',
+ 'Szeged':'Object 2158', 'Debrecen':'Object 2023'
+}
+by_object={c['name']:c for c in circles}
+windows={city:by_object[object_name] for city,object_name in window_objects.items()}
+for window in windows.values():chosen[window['name']]=window
 mask=Image.new('L',source.size);md=ImageDraw.Draw(mask)
 for c in chosen.values():md.ellipse(c['box'],fill=255)
 slot=[(x*sx,y*sy) for x,y in json.loads((A/'globe_slot.json').read_text())];md.polygon(slot,fill=255)
@@ -62,7 +69,7 @@ d.text((35,1152),'Szemléltető minta · Az öt kiemelt távolság közelítő b
 shadow=Image.new('RGBA',(W,H));sd=ImageDraw.Draw(shadow);sd.rounded_rectangle((PX+4,PY+8,PX+FW+11,PY+FH+11),radius=4,fill=(41,37,92,65));base=Image.alpha_composite(base,shadow.filter(ImageFilter.GaussianBlur(9)))
 # Focus includes the actual city label and its neighbouring aperture.
 points={'Kecskemét':(gx,gy)}
-shifts={'Budapest':(-40,-8),'Győr':(17,5),'Pécs':(-26,-8),'Szeged':(-20,-3),'Debrecen':(25,-10)}
+shifts={'Budapest':(-40,-8),'Győr':(17,5),'Pécs':(18,-3),'Szeged':(-20,-3),'Debrecen':(23,4)}
 for name,c in windows.items():
  x,y=center(c['box']);dx,dy=shifts[name];points[name]=(x+dx/S,y+dy/S)
 # Each stop lasts long enough to read; travel is eased, never an abrupt jump.
@@ -141,15 +148,19 @@ def frame(t):
  return im.convert('RGB')
 def main():
  for t in [0,2.3,4.4,6.7,7.9,9.7,10.8,12.7,13.8,15.7,16.8,18.7,19.8,24.5]:frame(t).save(REVIEW/f'frame-{t}.jpg',quality=93)
- frame(7.9).save(OUT/'terkep-nagyitos-bemutato-v2.webp',quality=93,method=6)
+ frame(7.9).save(OUT/'terkep-nagyitos-bemutato-v3.webp',quality=93,method=6)
  if '--stills' in sys.argv:return
- command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-nagyitos-bemutato-v2.mp4')]
+ command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-nagyitos-bemutato-v3.mp4')]
  process=subprocess.Popen(command,stdin=subprocess.PIPE)
+ stationary_frames={}
  for i in range(DURATION*FPS):
-  process.stdin.write(frame(i/FPS).tobytes())
+  t=i/FPS;state=lens_state(t)
+  key=state[0] if state and state[0] and state[2]==1 and 3.3<=t<=21.2 else None
+  if key and key not in stationary_frames:stationary_frames[key]=frame(t).tobytes()
+  process.stdin.write(stationary_frames[key] if key else frame(t).tobytes())
   if i%125==0:print(f'{i}/{DURATION*FPS}',flush=True)
  process.stdin.close()
  if process.wait()!=0:raise RuntimeError('ffmpeg failed')
- print('Done:',OUT/'terkep-nagyitos-bemutato-v2.mp4',flush=True)
+ print('Done:',OUT/'terkep-nagyitos-bemutato-v3.mp4',flush=True)
 
 if __name__ == "__main__":main()

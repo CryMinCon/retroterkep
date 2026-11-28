@@ -55,3 +55,5 @@ A főoldal és a `/mukodes/` oldal ugyanazt a 26 másodperces MP4-et használja.
 Újrarenderelés: `python scripts/render-demo.py` (Pillow és ffmpeg szükséges). A `--stills` kapcsoló csak az ellenőrző képeket és a posztert készíti el. A forrás a `scripts/demo-assets/` mappában van. A régi videó közvetlen hivatkozásokhoz megmarad.
 
 A nagyító mozgatása közben nincs célváros- és km-kiírás: az csak a megállás után jelenik meg. A szinkron ellenőrzése: `python scripts/demo.test.py`.
+
+Pécs: Object 2106, Debrecen: Object 2023 – a városnevek bal oldalán lévő, kézzel ellenőrzött nyílások. A térbeli regresszióteszt a helyes ablakban látható és a régi helyen hiányzó számképet is ellenőrzi.

@@ -20,6 +20,17 @@ class FocusReadoutTest(unittest.TestCase):
    state=demo.lens_state(start+1.2)
    self.assertEqual(state[0],city)
    self.assertEqual(demo.selected[city][1],expected[city])
+ def test_corrected_numbers_are_at_the_city_name_windows(self):
+  # Reviewed image coordinates: the windows immediately left of each city name.
+  # The former positions (to the right/below) must now be empty paper.
+  image=demo.native_map(1).convert('RGB')
+  def ink_count(center):
+   x,y=center
+   region=image.crop((x-18,y-18,x+18,y+18))
+   return sum(max(region.getpixel((a,b)))<110 for a in range(36) for b in range(36) if (a-18)**2+(b-18)**2<16**2)
+  for city,correct,wrong in [('Pécs',(873,1531),(1051,1565)),('Debrecen',(2236,782),(2236,854))]:
+   self.assertGreater(ink_count(correct),30,f'{city}: no number at the correct window')
+   self.assertEqual(ink_count(wrong),0,f'{city}: old wrong window still contains a number')
  def test_transitions_do_not_claim_a_distance_for_a_different_city(self):
   for city,start in demo.stops[1:]:
    for offset in [.04,.2,.42,.68,.84]:
