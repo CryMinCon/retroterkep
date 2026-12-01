@@ -15,6 +15,16 @@ def font(s,b=False):return ImageFont.truetype(str(ROOT/'dist/assets/fonts'/('Ope
 def center(b):return ((b[0]+b[2])/2,(b[1]+b[3])/2)
 def ease(x):return (1-math.cos(math.pi*max(0,min(1,x))))/2
 source=Image.open(A/'terkep.webp').convert('RGBA'); CW,CH=source.size
+# The left-column brand is a fixed layout element on the map front.
+# Keep the original subtitle/country print together above the complete logo.
+# This puts the logo below the globe magnifier's path as well as inside the
+# column edges, so neither the globe nor the lens can cover the artwork.
+map_subtitle=source.crop((4,552,310,680))
+ImageDraw.Draw(source).rectangle((3,339,310,775),fill=source.getpixel((100,400)))
+source.alpha_composite(map_subtitle,(4,350))
+map_brand=Image.open(ROOT/'dist/assets/logos/popart-04.webp').convert('RGBA')
+map_brand.thumbnail((285,190),Image.Resampling.LANCZOS)
+source.alpha_composite(map_brand,(round((312-map_brand.width)/2),560))
 sx,sy=CW/761,CH/530
 circles=json.loads((A/'psd_apertures.json').read_text())
 sidebar=json.loads((A/'insert-sidebar.json').read_text())
@@ -183,10 +193,10 @@ def frame(t):
  d.text((800,1075),phase,font=font(23,True),fill=CREAM,anchor='mm')
  return im.convert('RGB')
 def main():
- for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v6-{t}.jpg',quality=93)
- frame(14.2).save(OUT/'terkep-pontos-kivagas-v6.webp',quality=93,method=6)
+ for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v7-{t}.jpg',quality=93)
+ frame(14.2).save(OUT/'terkep-04-logo-v7.webp',quality=93,method=6)
  if '--stills' in sys.argv:return
- command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-pontos-kivagas-v6.mp4')]
+ command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-04-logo-v7.mp4')]
  process=subprocess.Popen(command,stdin=subprocess.PIPE)
  stationary_frames={}
  for i in range(DURATION*FPS):
@@ -197,6 +207,6 @@ def main():
   if i%125==0:print(f'{i}/{DURATION*FPS}',flush=True)
  process.stdin.close()
  if process.wait()!=0:raise RuntimeError('ffmpeg failed')
- print('Done:',OUT/'terkep-pontos-kivagas-v6.mp4',flush=True)
+ print('Done:',OUT/'terkep-04-logo-v7.mp4',flush=True)
 
 if __name__ == "__main__":main()
