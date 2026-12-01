@@ -112,46 +112,32 @@ form.addEventListener('submit', async event => {
   } finally {clearTimeout(timeout);}
 });
 
-// Complete, shareable logo catalogue; no customer data is stored.
-import {logoConcepts, logoGroups} from './logos/catalog.js?v=20261122-osszes-logo';
+// Six shareable color variants of the selected pop-art logo.
+import {logoConcepts} from './logos/catalog.js?v=20261201-popart';
 const logoButtons = document.querySelectorAll('[data-logo-option]');
-const logoVariant = document.querySelector('#logo-variant');
-let selectedLogoKey = '07';
 function selectLogo(key, updateUrl = false) {
-  if (!Object.hasOwn(logoConcepts, key)) key = Object.hasOwn(logoGroups, key) ? Object.keys(logoConcepts).find(id => logoConcepts[id].group === key) : '07';
+  if (!Object.hasOwn(logoConcepts, key)) key = 'pop01';
   const concept = logoConcepts[key];
-  selectedLogoKey = key;
-  document.documentElement.classList.toggle('badge-logo-preview', ['oval', 'circle', 'map-oval', 'map-circle'].includes(concept.form));
+  document.documentElement.classList.remove('badge-logo-preview');
   document.querySelectorAll('[data-logo-artwork]').forEach(artwork => {
     artwork.className = `logo-artwork logo-artwork--${key}`;
     const image = artwork.querySelector('img');
     image.width = concept.width;
     image.height = concept.height;
-    image.alt = `retroterkep – ${concept.name} logó`;
+    image.alt = `RetroTérkép – ${concept.name} pop-art logó`;
     image.src = concept.src;
   });
   logoButtons.forEach(button => {
-    const active = button.dataset.logoOption === concept.group;
+    const active = button.dataset.logoOption === key;
     button.classList.toggle('selected', active);
     button.setAttribute('aria-pressed', String(active));
   });
-  const variants = Object.entries(logoConcepts).filter(([,entry]) => entry.group === concept.group);
-  logoVariant.replaceChildren(...variants.map(([id,entry]) => new Option(entry.name.split(' · ').slice(2).join(' · ') || 'Szabadforma', id)));
-  logoVariant.value = key;
-  logoVariant.closest('.logo-variant-field').hidden = variants.length < 2;
   document.querySelector('#logo-current').textContent = `Kiválasztva: ${concept.name}`;
   const url = new URL(window.location.href);
   url.searchParams.set('logo', key);
   document.querySelector('#logo-version-link').href = `${url.pathname}${url.search}#logok`;
   if (updateUrl) window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
 }
-logoButtons.forEach(button => button.addEventListener('click', () => {
-  const group = button.dataset.logoOption;
-  const form = logoConcepts[selectedLogoKey].form;
-  const match = Object.keys(logoConcepts).find(id => logoConcepts[id].group === group && logoConcepts[id].form === form)
-    || Object.keys(logoConcepts).find(id => logoConcepts[id].group === group);
-  selectLogo(match, true);
-}));
-logoVariant.addEventListener('change', () => selectLogo(logoVariant.value, true));
+logoButtons.forEach(button => button.addEventListener('click', () => selectLogo(button.dataset.logoOption, true)));
 selectLogo(new URL(window.location.href).searchParams.get('logo'));
 window.addEventListener('popstate', () => selectLogo(new URL(window.location.href).searchParams.get('logo')));

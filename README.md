@@ -57,3 +57,7 @@ A főoldal és a `/mukodes/` oldal ugyanazt a 26 másodperces MP4-et használja.
 A nagyító mozgatása közben nincs célváros- és km-kiírás: az csak a megállás után jelenik meg. A szinkron ellenőrzése: `python scripts/demo.test.py`.
 
 Pécs: Object 2106, Debrecen: Object 2023 – a városnevek bal oldalán lévő, kézzel ellenőrzött nyílások. A térbeli regresszióteszt a helyes ablakban látható és a régi helyen hiányzó számképet is ellenőrzi.
+
+## Pop-art logók
+
+A 9-es pop-art irány hat színváltozata maradt a honlapon, ékezetes „térkép” felirattal. A régi 39-es katalógus és képei eltávolítva. A színváltozatok `?logo=pop01` … `?logo=pop06` címmel megoszthatók; a korábbi vagy ismeretlen logóazonosítók az első pop-art változatra esnek vissza.

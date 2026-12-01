@@ -1,0 +1,37 @@
+/* Shared logo comparison controls. */
+.logo-artwork{position:relative;display:block;overflow:hidden;aspect-ratio:var(--logo-ratio);width:100%;isolation:isolate}
+.logo-artwork img,.brand .logo-artwork img{position:absolute;display:block;max-width:none;width:var(--logo-image-width);height:auto;left:var(--logo-image-left);top:var(--logo-image-top);object-fit:initial;object-position:initial}
+.brand .logo-frame{display:flex;align-items:center;justify-content:flex-start;margin:0}
+.brand .logo-artwork{margin:0;font-size:initial;line-height:normal;letter-spacing:normal}
+.brand .brand-tagline{margin-top:4px}
+.logo-review{padding-block:18px 25px;background:var(--lavender);border-bottom:1px solid #29255c22}
+.logo-review summary{cursor:pointer;color:var(--purple);font-size:16px;font-weight:800;line-height:1.5;padding-block:6px}
+.logo-review-body{padding-top:14px}
+.logo-review-body>p:first-child{margin-bottom:18px;font-size:16px;color:var(--muted)}
+.logo-review-layout{display:grid;align-items:start}
+.logo-options{display:grid;margin-top:0}
+.logo-options button{min-width:0;border:1px solid #29255c66;border-radius:8px;background:var(--cream);font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+.logo-options button:hover{border-color:var(--pink-dark)}
+.logo-options button.selected{background:var(--purple);color:white}
+.logo-preview-stage{display:flex;align-items:center;justify-content:center;border:1px solid #29255c33;border-radius:12px;overflow:hidden}
+.logo-current{margin-top:12px;font-weight:800;color:var(--purple)}
+.logo-review #logo-version-link{display:inline-block;margin-top:6px}
+/* Six color variations of the chosen pop-art logo, using complete transparent assets. */
+.logo-artwork{--logo-ratio:1536/1024;--logo-image-width:100%;--logo-image-left:0%;--logo-image-top:0%;--logo-brand-width:162px;--logo-mobile-width:141px;--logo-review-width:590px;--logo-mobile-preview-width:350px;clip-path:none}
+.brand .logo-frame{width:230px;height:110px}
+.brand .logo-artwork{width:162px;max-height:none}
+.site-header .header-inner{min-height:145px}
+html{scroll-padding-top:165px}
+.logo-review-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:30px}
+.logo-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.logo-options button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px;font-size:14px;min-height:148px}
+.logo-options button>img{display:block;width:100%;height:100px;object-fit:contain}
+.logo-options button>span{display:block}
+.logo-options button.selected{box-shadow:0 0 0 2px var(--purple)}
+.logo-preview-stage{height:450px;padding:18px;background:var(--cream)}
+.logo-preview-stage .logo-artwork{width:min(100%,590px)}
+.logo-current{font-size:16px}
+.brand>img.popart-static-logo,.header img.popart-static-logo{width:162px;height:auto;max-height:none;object-fit:contain;margin-bottom:12px}
+@media(max-width:900px){.main-nav{gap:16px}.logo-review-layout{gap:20px}}
+@media(max-width:800px){.logo-review-layout{grid-template-columns:1fr}.logo-options{grid-template-columns:repeat(3,minmax(0,1fr))}.logo-preview-stage{height:410px}}
+@media(max-width:640px){html{scroll-padding-top:148px}.brand .logo-frame{width:205px;height:96px}.brand .logo-artwork{width:141px;max-height:none}.site-header .header-inner{min-height:128px}.logo-review summary{font-size:16px}.logo-review-body>p:first-child{font-size:16px}.logo-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.logo-options button{font-size:14px;min-height:140px;padding:8px}.logo-options button>img{height:88px}.logo-preview-stage{height:260px;padding:12px}.logo-current,.logo-review #logo-version-link{font-size:14px}.brand>img.popart-static-logo,.header img.popart-static-logo{width:141px}}
