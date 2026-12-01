@@ -14,7 +14,9 @@
     "scale_x": 0.9998711710596347,
     "scale_y": 0.9987122203464515,
     "offset_x": 177.15041910183123,
-    "offset_y": 9.736379333342718
+    "offset_y": 9.736379333342718,
+    "column_pitch": 38.88961379097608,
+    "offset_x_origin0": 371.59848805671163
   },
   "note": "Original printed glyphs, no OCR or current route calculations.",
   "glyphs": [

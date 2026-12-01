@@ -50,7 +50,7 @@ Open Sans (400, 600, 800), valamint URW P052 Italic. A mellékelt fontlicencek a
 
 ## Nagyítós működési bemutató
 
-A főoldal és a `/mukodes/` oldal ugyanazt a 26 másodperces MP4-et használja. A nagyító az eredeti réteges térkép részletét nagyítja, nem külön ráírt számokat. Egyetlen közös betétlap hordozza a Kecskemét feliratot és az eredeti PDF-ből átvett 232 nyomtatott kilométeradatot. Minden nyílásban látható az adat, a nagyítón kívül is. A nagyítóval kiemelt értékek: Budapest 85, Győr 208, Pécs 207, Szeged 86, Debrecen 192 km. Ezek a korabeli betétlap adatai.
+A főoldal és a `/mukodes/` oldal ugyanazt a 34 másodperces MP4-et használja. A nagyító az eredeti réteges térkép részletét nagyítja, nem külön ráírt számokat. Egyetlen közös betétlap hordozza a kilenc eredeti kiinduló város nevét és az eredeti PDF teljes nyomtatott számsorait. Minden nyílásban látható az adat, a nagyítón kívül is. A nagyítóval kiemelt értékek: Budapest 85, Győr 208, Pécs 207, Szeged 86, Debrecen 192 km. Ezek a korabeli betétlap adatai.
 
 Újrarenderelés: `python scripts/render-demo.py` (Pillow és ffmpeg szükséges). A `--stills` kapcsoló csak az ellenőrző képeket és a posztert készíti el. A forrás a `scripts/demo-assets/` mappában van. A régi videó közvetlen hivatkozásokhoz megmarad.
 
@@ -62,4 +62,6 @@ Pécs: Object 2106, Debrecen: Object 2023 – a városnevek bal oldalán lévő,
 
 A 9-es pop-art irány hat színváltozata maradt a honlapon, ékezetes „térkép” felirattal. A régi 39-es katalógus és képei eltávolítva. A színváltozatok `?logo=pop01` … `?logo=pop06` címmel megoszthatók; a korábbi vagy ismeretlen logóazonosítók az első pop-art változatra esnek vissza.
 
-A betétlap előkészítése: `python scripts/prepare-insert.py "betétlap magyar ó.pdf"` (PyMuPDF, NumPy, SciPy, Pillow). A nyomtatott számok körvonalait raszterizáljuk és illesztjük; nincs OCR-alapú számbecslés. Az eredeti PDF SHA-256 azonosítója és a 232 ablakhoz tartozó forráskivágás az `insert-registration.json` fájlban szerepel, a változatlan számjegygrafikák az `insert-glyphs.webp` atlaszban. A számok az ablakokhoz középre illesztve jelennek meg, így a szomszédos kiindulóváros-oszlopok nem látszanak bele a nyílásokba.
+A betétlap előkészítése: `python scripts/prepare-insert.py "betétlap magyar ó.pdf"` (PyMuPDF, NumPy, SciPy, Pillow). A nyomtatott számok körvonalait raszterizáljuk és illesztjük; nincs OCR-alapú számbecslés. Az eredeti PDF SHA-256 azonosítója és a 232 ablakhoz tartozó forráskivágás az `insert-registration.json` fájlban szerepel, a változatlan számjegygrafikák az `insert-glyphs.webp` atlaszban. Ez az atlasz az illesztés ellenőrzéséhez marad meg; a v5 animáció a teljes eredeti számsorokat tartalmazó panelt használja.
+
+A v5 bemutató a teljes betétlappanelt (`insert-panel.webp`, a PDF alsó bal paneljének kétszeres felbontású rasztere) mozgatja egyetlen rétegként. A rögzített előlap nyílásait csak az elmozdítás után alkalmazzuk. Így minden következő városnév és annak mind a 232 értéke áthalad a nyílásokon. A kilenc név ugyanazon a fizikai oszloptávolságon szerepel, a hosszú nevek a földgömb nyílásába vannak illesztve. A nyitó szakasz mind a kilenc oszlopnál megáll, majd Kecskemétre áll be a nagyítós leolvasáshoz. A záró szakaszban ismét együtt mozognak a nevek és a számok.

@@ -23,7 +23,7 @@ class FocusReadoutTest(unittest.TestCase):
  def test_corrected_numbers_are_at_the_city_name_windows(self):
   # The corrected Pécs/Debrecen apertures retain their own source glyphs;
   # neighbouring apertures now also contain their distinct printed values.
-  image=demo.native_map(1).convert('RGB')
+  image=demo.native_map(5).convert('RGB')
   def ink_count(center):
    x,y=center
    region=image.crop((x-18,y-18,x+18,y+18))
@@ -35,22 +35,35 @@ class FocusReadoutTest(unittest.TestCase):
   self.assertEqual(len(demo.chosen),232)
   self.assertEqual(len({tuple(e['source_box']) for e in demo.registration['glyphs']}),232)
   self.assertLess(max(e['registration_error'] for e in demo.registration['glyphs']),10)
-  image=demo.native_map(1).convert('RGB')
+  image=demo.native_map(5).convert('RGB')
   for window in demo.chosen.values():
    x,y=demo.center(window['box'])
    crop=image.crop((round(x)-19,round(y)-16,round(x)+19,round(y)+16))
-   ink=sum(max(pixel)<110 for pixel in crop.getdata())
+   ink=sum(max(crop.getpixel((xx,yy)))<110 for yy in range(crop.height) for xx in range(crop.width))
    self.assertGreater(ink,15,f'{window["name"]}: empty aperture')
- def test_aperture_glyphs_are_cleanly_separated(self):
-  # Ink outside a 38x28 center rectangle would be a neighbouring column
-  # leaking through the opening, rather than the selected original value.
+ def test_all_nine_origin_names_pass_the_globe(self):
+  stops={round(demo.sheet_column(i/25)) for i in range(195)
+         if abs(demo.sheet_column(i/25)-round(demo.sheet_column(i/25)))<.0001}
+  self.assertEqual(stops,set(range(9)))
+  x,y=round(demo.gx),round(demo.gy)
+  views={demo.native_map(i).crop((x-40,y-90,x+40,y+90)).tobytes() for i in range(9)}
+  self.assertEqual(len(views),9)
+ def test_numbers_and_names_are_on_the_same_moving_sheet(self):
+  # Every aperture must sample the same translated paper, including between
+  # registered city columns. This catches masking a single city's data before
+  # motion, which made following names and values disappear in the old demo.
+  for column in [0,.35,1.6,4.2,5,7.75,8]:
+   image=demo.native_map(column)
+   offset=round(-column*demo.PITCH)
+   for window in demo.windows.values():
+    x,y=map(round,demo.center(window['box']))
+    self.assertEqual(image.getpixel((x,y)),demo.paper.getpixel((x-offset,y)))
+  before,after=demo.native_map(0),demo.native_map(5)
+  changed=0
   for window in demo.chosen.values():
-   x,y=demo.center(window['box'])
-   region=demo.printed.crop((round(x)-23,round(y)-23,round(x)+23,round(y)+23))
-   for yy in range(46):
-    for xx in range(46):
-     if 3<=xx<=42 and 8<=yy<=38:continue
-     self.assertLess(region.getpixel((xx,yy))[3],40)
+   x,y=map(round,demo.center(window['box']));box=(x-16,y-14,x+16,y+14)
+   changed+=before.crop(box).tobytes()!=after.crop(box).tobytes()
+  self.assertGreater(changed,200)
  def test_transitions_do_not_claim_a_distance_for_a_different_city(self):
   for city,start in demo.stops[1:]:
    for offset in [.04,.2,.42,.68,.84]:

@@ -73,6 +73,9 @@ entries = []
 atlas = Image.new('RGBA', (2048, math.ceil((len(circles)-2)/16)*96))
 large = page.get_pixmap(matrix=fitz.Matrix(3,3), clip=fitz.Rect(panel))
 large_image = Image.frombytes('RGB',(large.width,large.height),large.samples).convert('L')
+# Keep every origin column for physical sliding, rather than only the
+# Kecskemét samples. Render the original outlined sheet at twice native scale.
+large_image.resize((pix.width*2,pix.height*2),Image.Resampling.LANCZOS).save(A/'insert-panel.webp',lossless=True,method=6)
 used = set()
 for i, circle in enumerate(circles):
     if i in (0, 233):  # globe artwork and diagonal city-selection opening
@@ -100,7 +103,8 @@ for i, circle in enumerate(circles):
 atlas.save(A/'insert-glyphs.webp',lossless=True,method=6)
 metadata = {'source':pdf.name,'sha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),
             'page':1,'panel':list(panel),'origin':'Kecskemét','origin_column':5,
-            'registration':{'scale_x':ax,'scale_y':ay,'offset_x':dx,'offset_y':dy},
+            'registration':{'scale_x':ax,'scale_y':ay,'offset_x':dx,'offset_y':dy,
+                            'column_pitch':float(-step),'offset_x_origin0':float(offset)},
             'note':'Original printed glyphs, no OCR or current route calculations.',
             'glyphs':entries}
 (A/'insert-registration.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
