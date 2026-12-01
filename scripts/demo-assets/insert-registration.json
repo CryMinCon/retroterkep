@@ -1,0 +1,3734 @@
+{
+  "source": "betétlap magyar ó.pdf",
+  "sha256": "e6229f3bacaaa68be78ca8d39602b01d7899b6abe6a8e78c612564bc781733e9",
+  "page": 1,
+  "panel": [
+    690,
+    2656,
+    3355,
+    4518
+  ],
+  "origin": "Kecskemét",
+  "origin_column": 5,
+  "registration": {
+    "scale_x": 0.9998711710596347,
+    "scale_y": 0.9987122203464515,
+    "offset_x": 177.15041910183123,
+    "offset_y": 9.736379333342718
+  },
+  "note": "Original printed glyphs, no OCR or current route calculations.",
+  "glyphs": [
+    {
+      "object": "Object 1993",
+      "source_box": [
+        854,
+        124,
+        884,
+        142
+      ],
+      "registration_error": 0.7511,
+      "atlas_box": [
+        0,
+        0,
+        96,
+        60
+      ]
+    },
+    {
+      "object": "Object 1994",
+      "source_box": [
+        912,
+        89,
+        942,
+        107
+      ],
+      "registration_error": 1.9152,
+      "atlas_box": [
+        128,
+        0,
+        224,
+        60
+      ]
+    },
+    {
+      "object": "Object 1995",
+      "source_box": [
+        1031,
+        160,
+        1061,
+        178
+      ],
+      "registration_error": 1.9101,
+      "atlas_box": [
+        256,
+        0,
+        352,
+        60
+      ]
+    },
+    {
+      "object": "Object 1996",
+      "source_box": [
+        858,
+        195,
+        888,
+        213
+      ],
+      "registration_error": 3.8189,
+      "atlas_box": [
+        384,
+        0,
+        480,
+        60
+      ]
+    },
+    {
+      "object": "Object 1997",
+      "source_box": [
+        1031,
+        231,
+        1061,
+        249
+      ],
+      "registration_error": 3.08,
+      "atlas_box": [
+        512,
+        0,
+        608,
+        60
+      ]
+    },
+    {
+      "object": "Object 1998",
+      "source_box": [
+        1210,
+        268,
+        1240,
+        286
+      ],
+      "registration_error": 1.731,
+      "atlas_box": [
+        640,
+        0,
+        736,
+        60
+      ]
+    },
+    {
+      "object": "Object 1999",
+      "source_box": [
+        1211,
+        195,
+        1240,
+        213
+      ],
+      "registration_error": 1.1835,
+      "atlas_box": [
+        768,
+        0,
+        861,
+        60
+      ]
+    },
+    {
+      "object": "Object 2000",
+      "source_box": [
+        1387,
+        160,
+        1417,
+        178
+      ],
+      "registration_error": 1.5311,
+      "atlas_box": [
+        896,
+        0,
+        992,
+        60
+      ]
+    },
+    {
+      "object": "Object 2001",
+      "source_box": [
+        1389,
+        89,
+        1414,
+        107
+      ],
+      "registration_error": 1.7651,
+      "atlas_box": [
+        1024,
+        0,
+        1105,
+        60
+      ]
+    },
+    {
+      "object": "Object 2002",
+      "source_box": [
+        1390,
+        303,
+        1420,
+        320
+      ],
+      "registration_error": 2.5896,
+      "atlas_box": [
+        1152,
+        0,
+        1248,
+        57
+      ]
+    },
+    {
+      "object": "Object 2003",
+      "source_box": [
+        1566,
+        268,
+        1596,
+        286
+      ],
+      "registration_error": 2.1562,
+      "atlas_box": [
+        1280,
+        0,
+        1376,
+        60
+      ]
+    },
+    {
+      "object": "Object 2004",
+      "source_box": [
+        1623,
+        232,
+        1650,
+        249
+      ],
+      "registration_error": 5.282,
+      "atlas_box": [
+        1408,
+        0,
+        1495,
+        57
+      ]
+    },
+    {
+      "object": "Object 2005",
+      "source_box": [
+        1743,
+        303,
+        1773,
+        320
+      ],
+      "registration_error": 2.5412,
+      "atlas_box": [
+        1536,
+        0,
+        1632,
+        57
+      ]
+    },
+    {
+      "object": "Object 2006",
+      "source_box": [
+        1802,
+        195,
+        1832,
+        213
+      ],
+      "registration_error": 1.2679,
+      "atlas_box": [
+        1664,
+        0,
+        1760,
+        60
+      ]
+    },
+    {
+      "object": "Object 2007",
+      "source_box": [
+        1740,
+        89,
+        1766,
+        106
+      ],
+      "registration_error": 6.6832,
+      "atlas_box": [
+        1792,
+        0,
+        1876,
+        57
+      ]
+    },
+    {
+      "object": "Object 2008",
+      "source_box": [
+        1922,
+        124,
+        1952,
+        142
+      ],
+      "registration_error": 1.6656,
+      "atlas_box": [
+        1920,
+        0,
+        2016,
+        60
+      ]
+    },
+    {
+      "object": "Object 2009",
+      "source_box": [
+        1982,
+        160,
+        2012,
+        178
+      ],
+      "registration_error": 3.6488,
+      "atlas_box": [
+        0,
+        96,
+        96,
+        156
+      ]
+    },
+    {
+      "object": "Object 2010",
+      "source_box": [
+        2099,
+        89,
+        2129,
+        106
+      ],
+      "registration_error": 2.9766,
+      "atlas_box": [
+        128,
+        96,
+        224,
+        153
+      ]
+    },
+    {
+      "object": "Object 2011",
+      "source_box": [
+        2454,
+        89,
+        2483,
+        106
+      ],
+      "registration_error": 2.7043,
+      "atlas_box": [
+        256,
+        96,
+        349,
+        153
+      ]
+    },
+    {
+      "object": "Object 2012",
+      "source_box": [
+        2100,
+        231,
+        2130,
+        249
+      ],
+      "registration_error": 2.7009,
+      "atlas_box": [
+        384,
+        96,
+        480,
+        156
+      ]
+    },
+    {
+      "object": "Object 2013",
+      "source_box": [
+        2159,
+        196,
+        2189,
+        214
+      ],
+      "registration_error": 2.8006,
+      "atlas_box": [
+        512,
+        96,
+        608,
+        156
+      ]
+    },
+    {
+      "object": "Object 2014",
+      "source_box": [
+        2279,
+        267,
+        2308,
+        285
+      ],
+      "registration_error": 1.6717,
+      "atlas_box": [
+        640,
+        96,
+        733,
+        156
+      ]
+    },
+    {
+      "object": "Object 2015",
+      "source_box": [
+        2098,
+        303,
+        2127,
+        320
+      ],
+      "registration_error": 5.0025,
+      "atlas_box": [
+        768,
+        96,
+        861,
+        153
+      ]
+    },
+    {
+      "object": "Object 2016",
+      "source_box": [
+        2042,
+        409,
+        2072,
+        427
+      ],
+      "registration_error": 1.4606,
+      "atlas_box": [
+        896,
+        96,
+        992,
+        156
+      ]
+    },
+    {
+      "object": "Object 2017",
+      "source_box": [
+        2099,
+        445,
+        2129,
+        463
+      ],
+      "registration_error": 3.6125,
+      "atlas_box": [
+        1024,
+        96,
+        1120,
+        156
+      ]
+    },
+    {
+      "object": "Object 2018",
+      "source_box": [
+        2161,
+        480,
+        2190,
+        498
+      ],
+      "registration_error": 2.1784,
+      "atlas_box": [
+        1152,
+        96,
+        1245,
+        156
+      ]
+    },
+    {
+      "object": "Object 2019",
+      "source_box": [
+        2218,
+        588,
+        2245,
+        605
+      ],
+      "registration_error": 4.0434,
+      "atlas_box": [
+        1280,
+        96,
+        1367,
+        153
+      ]
+    },
+    {
+      "object": "Object 2020",
+      "source_box": [
+        1982,
+        517,
+        2011,
+        534
+      ],
+      "registration_error": 2.4268,
+      "atlas_box": [
+        1408,
+        96,
+        1501,
+        153
+      ]
+    },
+    {
+      "object": "Object 2021",
+      "source_box": [
+        2043,
+        623,
+        2073,
+        641
+      ],
+      "registration_error": 1.2242,
+      "atlas_box": [
+        1536,
+        96,
+        1632,
+        156
+      ]
+    },
+    {
+      "object": "Object 2022",
+      "source_box": [
+        2105,
+        659,
+        2134,
+        676
+      ],
+      "registration_error": 2.5272,
+      "atlas_box": [
+        1664,
+        96,
+        1757,
+        153
+      ]
+    },
+    {
+      "object": "Object 2023",
+      "source_box": [
+        2043,
+        766,
+        2071,
+        784
+      ],
+      "registration_error": 2.6074,
+      "atlas_box": [
+        1792,
+        96,
+        1882,
+        156
+      ]
+    },
+    {
+      "object": "Object 2024",
+      "source_box": [
+        2279,
+        695,
+        2309,
+        712
+      ],
+      "registration_error": 2.1681,
+      "atlas_box": [
+        1920,
+        96,
+        2016,
+        153
+      ]
+    },
+    {
+      "object": "Object 2025",
+      "source_box": [
+        2338,
+        731,
+        2367,
+        748
+      ],
+      "registration_error": 0.9428,
+      "atlas_box": [
+        0,
+        192,
+        93,
+        249
+      ]
+    },
+    {
+      "object": "Object 2026",
+      "source_box": [
+        2337,
+        801,
+        2366,
+        819
+      ],
+      "registration_error": 2.1768,
+      "atlas_box": [
+        128,
+        192,
+        221,
+        252
+      ]
+    },
+    {
+      "object": "Object 2027",
+      "source_box": [
+        2338,
+        873,
+        2368,
+        891
+      ],
+      "registration_error": 1.0241,
+      "atlas_box": [
+        256,
+        192,
+        352,
+        252
+      ]
+    },
+    {
+      "object": "Object 2028",
+      "source_box": [
+        2398,
+        908,
+        2427,
+        926
+      ],
+      "registration_error": 2.5503,
+      "atlas_box": [
+        384,
+        192,
+        477,
+        252
+      ]
+    },
+    {
+      "object": "Object 2029",
+      "source_box": [
+        2217,
+        374,
+        2247,
+        391
+      ],
+      "registration_error": 2.709,
+      "atlas_box": [
+        512,
+        192,
+        608,
+        249
+      ]
+    },
+    {
+      "object": "Object 2030",
+      "source_box": [
+        2396,
+        410,
+        2422,
+        428
+      ],
+      "registration_error": 4.5857,
+      "atlas_box": [
+        640,
+        192,
+        724,
+        252
+      ]
+    },
+    {
+      "object": "Object 2031",
+      "source_box": [
+        2277,
+        552,
+        2307,
+        570
+      ],
+      "registration_error": 4.1903,
+      "atlas_box": [
+        768,
+        192,
+        864,
+        252
+      ]
+    },
+    {
+      "object": "Object 2032",
+      "source_box": [
+        2337,
+        516,
+        2366,
+        534
+      ],
+      "registration_error": 1.4786,
+      "atlas_box": [
+        896,
+        192,
+        989,
+        252
+      ]
+    },
+    {
+      "object": "Object 2033",
+      "source_box": [
+        2398,
+        624,
+        2428,
+        641
+      ],
+      "registration_error": 1.3875,
+      "atlas_box": [
+        1024,
+        192,
+        1120,
+        249
+      ]
+    },
+    {
+      "object": "Object 2034",
+      "source_box": [
+        2395,
+        339,
+        2425,
+        357
+      ],
+      "registration_error": 2.9695,
+      "atlas_box": [
+        1152,
+        192,
+        1248,
+        252
+      ]
+    },
+    {
+      "object": "Object 2035",
+      "source_box": [
+        1562,
+        125,
+        1592,
+        143
+      ],
+      "registration_error": 4.0905,
+      "atlas_box": [
+        1280,
+        192,
+        1376,
+        252
+      ]
+    },
+    {
+      "object": "Object 2036",
+      "source_box": [
+        856,
+        267,
+        885,
+        284
+      ],
+      "registration_error": 0.9052,
+      "atlas_box": [
+        1408,
+        192,
+        1501,
+        249
+      ]
+    },
+    {
+      "object": "Object 2037",
+      "source_box": [
+        620,
+        339,
+        646,
+        356
+      ],
+      "registration_error": 1.14,
+      "atlas_box": [
+        1536,
+        192,
+        1620,
+        249
+      ]
+    },
+    {
+      "object": "Object 2038",
+      "source_box": [
+        504,
+        410,
+        530,
+        427
+      ],
+      "registration_error": 0.5125,
+      "atlas_box": [
+        1664,
+        192,
+        1748,
+        249
+      ]
+    },
+    {
+      "object": "Object 2039",
+      "source_box": [
+        677,
+        374,
+        707,
+        392
+      ],
+      "registration_error": 2.1825,
+      "atlas_box": [
+        1792,
+        192,
+        1888,
+        252
+      ]
+    },
+    {
+      "object": "Object 2040",
+      "source_box": [
+        856,
+        409,
+        886,
+        427
+      ],
+      "registration_error": 1.1127,
+      "atlas_box": [
+        1920,
+        192,
+        2016,
+        252
+      ]
+    },
+    {
+      "object": "Object 2041",
+      "source_box": [
+        680,
+        445,
+        710,
+        462
+      ],
+      "registration_error": 1.8987,
+      "atlas_box": [
+        0,
+        288,
+        96,
+        345
+      ]
+    },
+    {
+      "object": "Object 2042",
+      "source_box": [
+        737,
+        481,
+        767,
+        499
+      ],
+      "registration_error": 3.1113,
+      "atlas_box": [
+        128,
+        288,
+        224,
+        348
+      ]
+    },
+    {
+      "object": "Object 2043",
+      "source_box": [
+        621,
+        553,
+        651,
+        570
+      ],
+      "registration_error": 3.2679,
+      "atlas_box": [
+        256,
+        288,
+        352,
+        345
+      ]
+    },
+    {
+      "object": "Object 2044",
+      "source_box": [
+        680,
+        588,
+        709,
+        605
+      ],
+      "registration_error": 2.8431,
+      "atlas_box": [
+        384,
+        288,
+        477,
+        345
+      ]
+    },
+    {
+      "object": "Object 2045",
+      "source_box": [
+        678,
+        659,
+        707,
+        676
+      ],
+      "registration_error": 1.8502,
+      "atlas_box": [
+        512,
+        288,
+        605,
+        345
+      ]
+    },
+    {
+      "object": "Object 2046",
+      "source_box": [
+        506,
+        695,
+        535,
+        713
+      ],
+      "registration_error": 5.2529,
+      "atlas_box": [
+        640,
+        288,
+        733,
+        348
+      ]
+    },
+    {
+      "object": "Object 2047",
+      "source_box": [
+        266,
+        553,
+        296,
+        570
+      ],
+      "registration_error": 0.9834,
+      "atlas_box": [
+        768,
+        288,
+        864,
+        345
+      ]
+    },
+    {
+      "object": "Object 2048",
+      "source_box": [
+        386,
+        624,
+        416,
+        641
+      ],
+      "registration_error": 1.3291,
+      "atlas_box": [
+        896,
+        288,
+        992,
+        345
+      ]
+    },
+    {
+      "object": "Object 2049",
+      "source_box": [
+        327,
+        374,
+        353,
+        391
+      ],
+      "registration_error": 2.6676,
+      "atlas_box": [
+        1024,
+        288,
+        1108,
+        345
+      ]
+    },
+    {
+      "object": "Object 2050",
+      "source_box": [
+        562,
+        731,
+        591,
+        748
+      ],
+      "registration_error": 2.2904,
+      "atlas_box": [
+        1152,
+        288,
+        1245,
+        345
+      ]
+    },
+    {
+      "object": "Object 2051",
+      "source_box": [
+        622,
+        766,
+        652,
+        784
+      ],
+      "registration_error": 3.3084,
+      "atlas_box": [
+        1280,
+        288,
+        1376,
+        348
+      ]
+    },
+    {
+      "object": "Object 2052",
+      "source_box": [
+        858,
+        695,
+        887,
+        712
+      ],
+      "registration_error": 1.8095,
+      "atlas_box": [
+        1408,
+        288,
+        1501,
+        345
+      ]
+    },
+    {
+      "object": "Object 2053",
+      "source_box": [
+        976,
+        767,
+        1002,
+        784
+      ],
+      "registration_error": 1.3769,
+      "atlas_box": [
+        1536,
+        288,
+        1620,
+        345
+      ]
+    },
+    {
+      "object": "Object 2054",
+      "source_box": [
+        918,
+        802,
+        946,
+        820
+      ],
+      "registration_error": 3.5877,
+      "atlas_box": [
+        1664,
+        288,
+        1754,
+        348
+      ]
+    },
+    {
+      "object": "Object 2055",
+      "source_box": [
+        858,
+        837,
+        887,
+        855
+      ],
+      "registration_error": 1.1164,
+      "atlas_box": [
+        1792,
+        288,
+        1885,
+        348
+      ]
+    },
+    {
+      "object": "Object 2056",
+      "source_box": [
+        1036,
+        873,
+        1065,
+        890
+      ],
+      "registration_error": 1.4115,
+      "atlas_box": [
+        1920,
+        288,
+        2013,
+        345
+      ]
+    },
+    {
+      "object": "Object 2057",
+      "source_box": [
+        977,
+        980,
+        1005,
+        997
+      ],
+      "registration_error": 2.2386,
+      "atlas_box": [
+        0,
+        384,
+        90,
+        441
+      ]
+    },
+    {
+      "object": "Object 2058",
+      "source_box": [
+        859,
+        909,
+        887,
+        927
+      ],
+      "registration_error": 1.8554,
+      "atlas_box": [
+        128,
+        384,
+        218,
+        444
+      ]
+    },
+    {
+      "object": "Object 2059",
+      "source_box": [
+        801,
+        945,
+        829,
+        962
+      ],
+      "registration_error": 1.0478,
+      "atlas_box": [
+        256,
+        384,
+        346,
+        441
+      ]
+    },
+    {
+      "object": "Object 2060",
+      "source_box": [
+        799,
+        1016,
+        828,
+        1033
+      ],
+      "registration_error": 1.2445,
+      "atlas_box": [
+        384,
+        384,
+        477,
+        441
+      ]
+    },
+    {
+      "object": "Object 2061",
+      "source_box": [
+        327,
+        944,
+        357,
+        962
+      ],
+      "registration_error": 0.8943,
+      "atlas_box": [
+        512,
+        384,
+        608,
+        444
+      ]
+    },
+    {
+      "object": "Object 2062",
+      "source_box": [
+        267,
+        981,
+        297,
+        998
+      ],
+      "registration_error": 3.2595,
+      "atlas_box": [
+        640,
+        384,
+        736,
+        441
+      ]
+    },
+    {
+      "object": "Object 2063",
+      "source_box": [
+        269,
+        1194,
+        299,
+        1211
+      ],
+      "registration_error": 2.1131,
+      "atlas_box": [
+        768,
+        384,
+        864,
+        441
+      ]
+    },
+    {
+      "object": "Object 2064",
+      "source_box": [
+        268,
+        1122,
+        295,
+        1140
+      ],
+      "registration_error": 3.4842,
+      "atlas_box": [
+        896,
+        384,
+        983,
+        444
+      ]
+    },
+    {
+      "object": "Object 2065",
+      "source_box": [
+        328,
+        873,
+        358,
+        891
+      ],
+      "registration_error": 2.1646,
+      "atlas_box": [
+        1024,
+        384,
+        1120,
+        444
+      ]
+    },
+    {
+      "object": "Object 2066",
+      "source_box": [
+        327,
+        802,
+        356,
+        819
+      ],
+      "registration_error": 1.3263,
+      "atlas_box": [
+        1152,
+        384,
+        1245,
+        441
+      ]
+    },
+    {
+      "object": "Object 2067",
+      "source_box": [
+        503,
+        837,
+        533,
+        855
+      ],
+      "registration_error": 2.5022,
+      "atlas_box": [
+        1280,
+        384,
+        1376,
+        444
+      ]
+    },
+    {
+      "object": "Object 2068",
+      "source_box": [
+        680,
+        873,
+        710,
+        890
+      ],
+      "registration_error": 2.1422,
+      "atlas_box": [
+        1408,
+        384,
+        1504,
+        441
+      ]
+    },
+    {
+      "object": "Object 2069",
+      "source_box": [
+        386,
+        1052,
+        415,
+        1069
+      ],
+      "registration_error": 2.2265,
+      "atlas_box": [
+        1536,
+        384,
+        1629,
+        441
+      ]
+    },
+    {
+      "object": "Object 2070",
+      "source_box": [
+        445,
+        1158,
+        475,
+        1176
+      ],
+      "registration_error": 0.6593,
+      "atlas_box": [
+        1664,
+        384,
+        1760,
+        444
+      ]
+    },
+    {
+      "object": "Object 2071",
+      "source_box": [
+        388,
+        1265,
+        417,
+        1283
+      ],
+      "registration_error": 2.1143,
+      "atlas_box": [
+        1792,
+        384,
+        1885,
+        444
+      ]
+    },
+    {
+      "object": "Object 2072",
+      "source_box": [
+        563,
+        1229,
+        592,
+        1247
+      ],
+      "registration_error": 1.3828,
+      "atlas_box": [
+        1920,
+        384,
+        2013,
+        444
+      ]
+    },
+    {
+      "object": "Object 2073",
+      "source_box": [
+        740,
+        1265,
+        769,
+        1283
+      ],
+      "registration_error": 2.0725,
+      "atlas_box": [
+        0,
+        480,
+        93,
+        540
+      ]
+    },
+    {
+      "object": "Object 2074",
+      "source_box": [
+        388,
+        1479,
+        418,
+        1496
+      ],
+      "registration_error": 1.81,
+      "atlas_box": [
+        128,
+        480,
+        224,
+        537
+      ]
+    },
+    {
+      "object": "Object 2075",
+      "source_box": [
+        270,
+        1408,
+        297,
+        1425
+      ],
+      "registration_error": 2.4885,
+      "atlas_box": [
+        256,
+        480,
+        343,
+        537
+      ]
+    },
+    {
+      "object": "Object 2076",
+      "source_box": [
+        386,
+        1336,
+        415,
+        1354
+      ],
+      "registration_error": 1.9175,
+      "atlas_box": [
+        384,
+        480,
+        477,
+        540
+      ]
+    },
+    {
+      "object": "Object 2077",
+      "source_box": [
+        447,
+        1443,
+        476,
+        1461
+      ],
+      "registration_error": 1.7279,
+      "atlas_box": [
+        512,
+        480,
+        605,
+        540
+      ]
+    },
+    {
+      "object": "Object 2078",
+      "source_box": [
+        507,
+        1551,
+        536,
+        1568
+      ],
+      "registration_error": 3.9013,
+      "atlas_box": [
+        640,
+        480,
+        733,
+        537
+      ]
+    },
+    {
+      "object": "Object 2079",
+      "source_box": [
+        387,
+        1621,
+        417,
+        1639
+      ],
+      "registration_error": 2.1884,
+      "atlas_box": [
+        768,
+        480,
+        864,
+        540
+      ]
+    },
+    {
+      "object": "Object 2080",
+      "source_box": [
+        449,
+        1728,
+        479,
+        1746
+      ],
+      "registration_error": 2.4037,
+      "atlas_box": [
+        896,
+        480,
+        992,
+        540
+      ]
+    },
+    {
+      "object": "Object 2081",
+      "source_box": [
+        567,
+        1657,
+        596,
+        1674
+      ],
+      "registration_error": 3.028,
+      "atlas_box": [
+        1024,
+        480,
+        1117,
+        537
+      ]
+    },
+    {
+      "object": "Object 2082",
+      "source_box": [
+        689,
+        1586,
+        718,
+        1603
+      ],
+      "registration_error": 7.7804,
+      "atlas_box": [
+        1152,
+        480,
+        1245,
+        537
+      ]
+    },
+    {
+      "object": "Object 2083",
+      "source_box": [
+        627,
+        1764,
+        657,
+        1781
+      ],
+      "registration_error": 4.932,
+      "atlas_box": [
+        1280,
+        480,
+        1376,
+        537
+      ]
+    },
+    {
+      "object": "Object 2084",
+      "source_box": [
+        743,
+        1693,
+        772,
+        1710
+      ],
+      "registration_error": 1.9839,
+      "atlas_box": [
+        1408,
+        480,
+        1501,
+        537
+      ]
+    },
+    {
+      "object": "Object 2085",
+      "source_box": [
+        803,
+        1728,
+        833,
+        1746
+      ],
+      "registration_error": 0.6054,
+      "atlas_box": [
+        1536,
+        480,
+        1632,
+        540
+      ]
+    },
+    {
+      "object": "Object 2086",
+      "source_box": [
+        921,
+        1657,
+        950,
+        1674
+      ],
+      "registration_error": 3.6489,
+      "atlas_box": [
+        1664,
+        480,
+        1757,
+        537
+      ]
+    },
+    {
+      "object": "Object 2087",
+      "source_box": [
+        980,
+        1764,
+        1010,
+        1781
+      ],
+      "registration_error": 3.7723,
+      "atlas_box": [
+        1792,
+        480,
+        1888,
+        537
+      ]
+    },
+    {
+      "object": "Object 2088",
+      "source_box": [
+        1037,
+        1586,
+        1065,
+        1603
+      ],
+      "registration_error": 1.7655,
+      "atlas_box": [
+        1920,
+        480,
+        2010,
+        537
+      ]
+    },
+    {
+      "object": "Object 2089",
+      "source_box": [
+        1039,
+        1515,
+        1067,
+        1532
+      ],
+      "registration_error": 0.3409,
+      "atlas_box": [
+        0,
+        576,
+        90,
+        633
+      ]
+    },
+    {
+      "object": "Object 2090",
+      "source_box": [
+        1095,
+        1479,
+        1124,
+        1497
+      ],
+      "registration_error": 2.7463,
+      "atlas_box": [
+        128,
+        576,
+        221,
+        636
+      ]
+    },
+    {
+      "object": "Object 2091",
+      "source_box": [
+        1098,
+        1621,
+        1126,
+        1639
+      ],
+      "registration_error": 1.7158,
+      "atlas_box": [
+        256,
+        576,
+        346,
+        636
+      ]
+    },
+    {
+      "object": "Object 2092",
+      "source_box": [
+        1155,
+        1728,
+        1184,
+        1746
+      ],
+      "registration_error": 1.4141,
+      "atlas_box": [
+        384,
+        576,
+        477,
+        636
+      ]
+    },
+    {
+      "object": "Object 2093",
+      "source_box": [
+        1215,
+        1693,
+        1244,
+        1710
+      ],
+      "registration_error": 2.8163,
+      "atlas_box": [
+        512,
+        576,
+        605,
+        633
+      ]
+    },
+    {
+      "object": "Object 2094",
+      "source_box": [
+        1274,
+        1657,
+        1302,
+        1674
+      ],
+      "registration_error": 1.5019,
+      "atlas_box": [
+        640,
+        576,
+        730,
+        633
+      ]
+    },
+    {
+      "object": "Object 2095",
+      "source_box": [
+        1512,
+        1728,
+        1541,
+        1746
+      ],
+      "registration_error": 0.8208,
+      "atlas_box": [
+        768,
+        576,
+        861,
+        636
+      ]
+    },
+    {
+      "object": "Object 2096",
+      "source_box": [
+        1627,
+        1657,
+        1655,
+        1674
+      ],
+      "registration_error": 5.7892,
+      "atlas_box": [
+        896,
+        576,
+        986,
+        633
+      ]
+    },
+    {
+      "object": "Object 2097",
+      "source_box": [
+        1571,
+        1764,
+        1600,
+        1782
+      ],
+      "registration_error": 3.0334,
+      "atlas_box": [
+        1024,
+        576,
+        1117,
+        636
+      ]
+    },
+    {
+      "object": "Object 2098",
+      "source_box": [
+        1570,
+        1621,
+        1599,
+        1639
+      ],
+      "registration_error": 3.1934,
+      "atlas_box": [
+        1152,
+        576,
+        1245,
+        636
+      ]
+    },
+    {
+      "object": "Object 2099",
+      "source_box": [
+        564,
+        1372,
+        593,
+        1390
+      ],
+      "registration_error": 1.1948,
+      "atlas_box": [
+        1280,
+        576,
+        1373,
+        636
+      ]
+    },
+    {
+      "object": "Object 2100",
+      "source_box": [
+        624,
+        1408,
+        653,
+        1425
+      ],
+      "registration_error": 3.1703,
+      "atlas_box": [
+        1408,
+        576,
+        1501,
+        633
+      ]
+    },
+    {
+      "object": "Object 2101",
+      "source_box": [
+        746,
+        1336,
+        774,
+        1354
+      ],
+      "registration_error": 4.351,
+      "atlas_box": [
+        1536,
+        576,
+        1626,
+        636
+      ]
+    },
+    {
+      "object": "Object 2102",
+      "source_box": [
+        921,
+        1372,
+        950,
+        1390
+      ],
+      "registration_error": 4.6159,
+      "atlas_box": [
+        1664,
+        576,
+        1757,
+        636
+      ]
+    },
+    {
+      "object": "Object 2103",
+      "source_box": [
+        1041,
+        1301,
+        1060,
+        1318
+      ],
+      "registration_error": 2.2456,
+      "atlas_box": [
+        1792,
+        576,
+        1855,
+        633
+      ]
+    },
+    {
+      "object": "Object 2104",
+      "source_box": [
+        1101,
+        1265,
+        1119,
+        1282
+      ],
+      "registration_error": 2.0546,
+      "atlas_box": [
+        1920,
+        576,
+        1980,
+        633
+      ]
+    },
+    {
+      "object": "Object 2105",
+      "source_box": [
+        1096,
+        1408,
+        1125,
+        1425
+      ],
+      "registration_error": 2.4766,
+      "atlas_box": [
+        0,
+        672,
+        93,
+        729
+      ]
+    },
+    {
+      "object": "Object 2106",
+      "source_box": [
+        683,
+        1514,
+        713,
+        1532
+      ],
+      "registration_error": 2.3311,
+      "atlas_box": [
+        128,
+        672,
+        224,
+        732
+      ]
+    },
+    {
+      "object": "Object 2107",
+      "source_box": [
+        860,
+        1550,
+        888,
+        1567
+      ],
+      "registration_error": 1.1867,
+      "atlas_box": [
+        256,
+        672,
+        346,
+        729
+      ]
+    },
+    {
+      "object": "Object 2108",
+      "source_box": [
+        919,
+        1443,
+        948,
+        1461
+      ],
+      "registration_error": 2.1127,
+      "atlas_box": [
+        384,
+        672,
+        477,
+        732
+      ]
+    },
+    {
+      "object": "Object 2109",
+      "source_box": [
+        562,
+        1087,
+        591,
+        1104
+      ],
+      "registration_error": 0.4182,
+      "atlas_box": [
+        512,
+        672,
+        605,
+        729
+      ]
+    },
+    {
+      "object": "Object 2110",
+      "source_box": [
+        740,
+        1122,
+        769,
+        1140
+      ],
+      "registration_error": 1.2004,
+      "atlas_box": [
+        640,
+        672,
+        733,
+        732
+      ]
+    },
+    {
+      "object": "Object 2111",
+      "source_box": [
+        800,
+        1159,
+        828,
+        1176
+      ],
+      "registration_error": 1.5189,
+      "atlas_box": [
+        768,
+        672,
+        858,
+        729
+      ]
+    },
+    {
+      "object": "Object 2112",
+      "source_box": [
+        860,
+        1194,
+        889,
+        1211
+      ],
+      "registration_error": 2.8557,
+      "atlas_box": [
+        896,
+        672,
+        989,
+        729
+      ]
+    },
+    {
+      "object": "Object 2113",
+      "source_box": [
+        447,
+        1016,
+        474,
+        1033
+      ],
+      "registration_error": 2.2184,
+      "atlas_box": [
+        1024,
+        672,
+        1111,
+        729
+      ]
+    },
+    {
+      "object": "Object 2114",
+      "source_box": [
+        506,
+        909,
+        536,
+        926
+      ],
+      "registration_error": 5.2684,
+      "atlas_box": [
+        1152,
+        672,
+        1248,
+        729
+      ]
+    },
+    {
+      "object": "Object 2115",
+      "source_box": [
+        621,
+        980,
+        651,
+        997
+      ],
+      "registration_error": 2.2462,
+      "atlas_box": [
+        1280,
+        672,
+        1376,
+        729
+      ]
+    },
+    {
+      "object": "Object 2116",
+      "source_box": [
+        741,
+        1052,
+        770,
+        1069
+      ],
+      "registration_error": 2.3816,
+      "atlas_box": [
+        1408,
+        672,
+        1501,
+        729
+      ]
+    },
+    {
+      "object": "Object 2117",
+      "source_box": [
+        918,
+        1087,
+        947,
+        1104
+      ],
+      "registration_error": 2.6452,
+      "atlas_box": [
+        1536,
+        672,
+        1629,
+        729
+      ]
+    },
+    {
+      "object": "Object 2118",
+      "source_box": [
+        1032,
+        588,
+        1062,
+        605
+      ],
+      "registration_error": 3.3109,
+      "atlas_box": [
+        1664,
+        672,
+        1760,
+        729
+      ]
+    },
+    {
+      "object": "Object 2119",
+      "source_box": [
+        1097,
+        552,
+        1126,
+        569
+      ],
+      "registration_error": 2.4193,
+      "atlas_box": [
+        1792,
+        672,
+        1885,
+        729
+      ]
+    },
+    {
+      "object": "Object 2120",
+      "source_box": [
+        1212,
+        624,
+        1240,
+        641
+      ],
+      "registration_error": 0.765,
+      "atlas_box": [
+        1920,
+        672,
+        2010,
+        729
+      ]
+    },
+    {
+      "object": "Object 2121",
+      "source_box": [
+        1035,
+        659,
+        1064,
+        677
+      ],
+      "registration_error": 0.8891,
+      "atlas_box": [
+        0,
+        768,
+        93,
+        828
+      ]
+    },
+    {
+      "object": "Object 2122",
+      "source_box": [
+        1153,
+        731,
+        1182,
+        748
+      ],
+      "registration_error": 0.9753,
+      "atlas_box": [
+        128,
+        768,
+        221,
+        825
+      ]
+    },
+    {
+      "object": "Object 2123",
+      "source_box": [
+        1216,
+        837,
+        1235,
+        855
+      ],
+      "registration_error": 1.5811,
+      "atlas_box": [
+        256,
+        768,
+        319,
+        828
+      ]
+    },
+    {
+      "object": "Object 2124",
+      "source_box": [
+        1157,
+        945,
+        1176,
+        962
+      ],
+      "registration_error": 1.3562,
+      "atlas_box": [
+        384,
+        768,
+        447,
+        825
+      ]
+    },
+    {
+      "object": "Object 2125",
+      "source_box": [
+        1156,
+        1015,
+        1176,
+        1033
+      ],
+      "registration_error": 1.9678,
+      "atlas_box": [
+        512,
+        768,
+        578,
+        828
+      ]
+    },
+    {
+      "object": "Object 2126",
+      "source_box": [
+        1217,
+        1052,
+        1236,
+        1069
+      ],
+      "registration_error": 2.7032,
+      "atlas_box": [
+        640,
+        768,
+        703,
+        825
+      ]
+    },
+    {
+      "object": "Object 2127",
+      "source_box": [
+        1337,
+        980,
+        1356,
+        997
+      ],
+      "registration_error": 2.0886,
+      "atlas_box": [
+        768,
+        768,
+        831,
+        825
+      ]
+    },
+    {
+      "object": "Object 2128",
+      "source_box": [
+        1336,
+        909,
+        1356,
+        927
+      ],
+      "registration_error": 1.7531,
+      "atlas_box": [
+        896,
+        768,
+        962,
+        828
+      ]
+    },
+    {
+      "object": "Object 2129",
+      "source_box": [
+        1395,
+        873,
+        1414,
+        890
+      ],
+      "registration_error": 1.4722,
+      "atlas_box": [
+        1024,
+        768,
+        1087,
+        825
+      ]
+    },
+    {
+      "object": "Object 2130",
+      "source_box": [
+        1687,
+        837,
+        1716,
+        854
+      ],
+      "registration_error": 1.0052,
+      "atlas_box": [
+        1152,
+        768,
+        1245,
+        825
+      ]
+    },
+    {
+      "object": "Object 2131",
+      "source_box": [
+        1511,
+        945,
+        1530,
+        962
+      ],
+      "registration_error": 3.638,
+      "atlas_box": [
+        1280,
+        768,
+        1343,
+        825
+      ]
+    },
+    {
+      "object": "Object 2132",
+      "source_box": [
+        1512,
+        1016,
+        1531,
+        1033
+      ],
+      "registration_error": 3.4291,
+      "atlas_box": [
+        1408,
+        768,
+        1471,
+        825
+      ]
+    },
+    {
+      "object": "Object 2133",
+      "source_box": [
+        1575,
+        1052,
+        1594,
+        1069
+      ],
+      "registration_error": 2.5249,
+      "atlas_box": [
+        1536,
+        768,
+        1599,
+        825
+      ]
+    },
+    {
+      "object": "Object 2134",
+      "source_box": [
+        1690,
+        980,
+        1710,
+        997
+      ],
+      "registration_error": 2.8649,
+      "atlas_box": [
+        1664,
+        768,
+        1730,
+        825
+      ]
+    },
+    {
+      "object": "Object 2135",
+      "source_box": [
+        1687,
+        908,
+        1715,
+        926
+      ],
+      "registration_error": 0.6392,
+      "atlas_box": [
+        1792,
+        768,
+        1882,
+        828
+      ]
+    },
+    {
+      "object": "Object 2136",
+      "source_box": [
+        1864,
+        873,
+        1892,
+        890
+      ],
+      "registration_error": 4.5703,
+      "atlas_box": [
+        1920,
+        768,
+        2010,
+        825
+      ]
+    },
+    {
+      "object": "Object 2137",
+      "source_box": [
+        1864,
+        945,
+        1893,
+        962
+      ],
+      "registration_error": 4.341,
+      "atlas_box": [
+        0,
+        864,
+        93,
+        921
+      ]
+    },
+    {
+      "object": "Object 2138",
+      "source_box": [
+        2042,
+        908,
+        2070,
+        926
+      ],
+      "registration_error": 3.7395,
+      "atlas_box": [
+        128,
+        864,
+        218,
+        924
+      ]
+    },
+    {
+      "object": "Object 2139",
+      "source_box": [
+        2043,
+        981,
+        2071,
+        998
+      ],
+      "registration_error": 4.0483,
+      "atlas_box": [
+        256,
+        864,
+        346,
+        921
+      ]
+    },
+    {
+      "object": "Object 2140",
+      "source_box": [
+        1865,
+        1016,
+        1893,
+        1033
+      ],
+      "registration_error": 3.8121,
+      "atlas_box": [
+        384,
+        864,
+        474,
+        921
+      ]
+    },
+    {
+      "object": "Object 2141",
+      "source_box": [
+        1924,
+        1051,
+        1953,
+        1069
+      ],
+      "registration_error": 2.5348,
+      "atlas_box": [
+        512,
+        864,
+        605,
+        924
+      ]
+    },
+    {
+      "object": "Object 2142",
+      "source_box": [
+        1982,
+        1087,
+        2011,
+        1104
+      ],
+      "registration_error": 0.9421,
+      "atlas_box": [
+        640,
+        864,
+        733,
+        921
+      ]
+    },
+    {
+      "object": "Object 2143",
+      "source_box": [
+        1634,
+        1087,
+        1653,
+        1104
+      ],
+      "registration_error": 0.6908,
+      "atlas_box": [
+        768,
+        864,
+        831,
+        921
+      ]
+    },
+    {
+      "object": "Object 2144",
+      "source_box": [
+        1807,
+        1122,
+        1836,
+        1140
+      ],
+      "registration_error": 1.6713,
+      "atlas_box": [
+        896,
+        864,
+        989,
+        924
+      ]
+    },
+    {
+      "object": "Object 2145",
+      "source_box": [
+        1453,
+        1119,
+        1477,
+        1143
+      ],
+      "registration_error": 1.9669,
+      "atlas_box": [
+        1024,
+        864,
+        1102,
+        942
+      ]
+    },
+    {
+      "object": "Object 2146",
+      "source_box": [
+        1632,
+        1158,
+        1651,
+        1176
+      ],
+      "registration_error": 2.8114,
+      "atlas_box": [
+        1152,
+        864,
+        1215,
+        924
+      ]
+    },
+    {
+      "object": "Object 2147",
+      "source_box": [
+        1277,
+        1087,
+        1295,
+        1104
+      ],
+      "registration_error": 0.876,
+      "atlas_box": [
+        1280,
+        864,
+        1340,
+        921
+      ]
+    },
+    {
+      "object": "Object 2148",
+      "source_box": [
+        1276,
+        1159,
+        1292,
+        1176
+      ],
+      "registration_error": 3.6161,
+      "atlas_box": [
+        1408,
+        864,
+        1462,
+        921
+      ]
+    },
+    {
+      "object": "Object 2149",
+      "source_box": [
+        1099,
+        1122,
+        1118,
+        1140
+      ],
+      "registration_error": 2.8619,
+      "atlas_box": [
+        1536,
+        864,
+        1599,
+        924
+      ]
+    },
+    {
+      "object": "Object 2150",
+      "source_box": [
+        1158,
+        1229,
+        1178,
+        1247
+      ],
+      "registration_error": 1.053,
+      "atlas_box": [
+        1664,
+        864,
+        1730,
+        924
+      ]
+    },
+    {
+      "object": "Object 2151",
+      "source_box": [
+        1217,
+        1336,
+        1233,
+        1354
+      ],
+      "registration_error": 4.295,
+      "atlas_box": [
+        1792,
+        864,
+        1846,
+        924
+      ]
+    },
+    {
+      "object": "Object 2152",
+      "source_box": [
+        1277,
+        1372,
+        1296,
+        1390
+      ],
+      "registration_error": 2.04,
+      "atlas_box": [
+        1920,
+        864,
+        1983,
+        924
+      ]
+    },
+    {
+      "object": "Object 2153",
+      "source_box": [
+        1278,
+        1443,
+        1297,
+        1461
+      ],
+      "registration_error": 1.0651,
+      "atlas_box": [
+        0,
+        960,
+        63,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2154",
+      "source_box": [
+        1398,
+        1301,
+        1417,
+        1318
+      ],
+      "registration_error": 0.8514,
+      "atlas_box": [
+        128,
+        960,
+        191,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2155",
+      "source_box": [
+        1455,
+        1266,
+        1472,
+        1283
+      ],
+      "registration_error": 3.2855,
+      "atlas_box": [
+        256,
+        960,
+        313,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2156",
+      "source_box": [
+        1633,
+        1229,
+        1652,
+        1247
+      ],
+      "registration_error": 1.8237,
+      "atlas_box": [
+        384,
+        960,
+        447,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2157",
+      "source_box": [
+        1573,
+        1336,
+        1593,
+        1353
+      ],
+      "registration_error": 3.3937,
+      "atlas_box": [
+        512,
+        960,
+        578,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2158",
+      "source_box": [
+        1574,
+        1408,
+        1593,
+        1425
+      ],
+      "registration_error": 3.4124,
+      "atlas_box": [
+        640,
+        960,
+        703,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2159",
+      "source_box": [
+        1629,
+        1443,
+        1658,
+        1461
+      ],
+      "registration_error": 2.1246,
+      "atlas_box": [
+        768,
+        960,
+        861,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2160",
+      "source_box": [
+        1394,
+        1515,
+        1423,
+        1532
+      ],
+      "registration_error": 0.5959,
+      "atlas_box": [
+        896,
+        960,
+        989,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2161",
+      "source_box": [
+        1451,
+        1550,
+        1479,
+        1567
+      ],
+      "registration_error": 2.7342,
+      "atlas_box": [
+        1024,
+        960,
+        1114,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2162",
+      "source_box": [
+        1748,
+        1301,
+        1776,
+        1318
+      ],
+      "registration_error": 1.9162,
+      "atlas_box": [
+        1152,
+        960,
+        1242,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2163",
+      "source_box": [
+        1805,
+        1265,
+        1834,
+        1283
+      ],
+      "registration_error": 3.7157,
+      "atlas_box": [
+        1280,
+        960,
+        1373,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2164",
+      "source_box": [
+        1865,
+        1372,
+        1891,
+        1390
+      ],
+      "registration_error": 6.6792,
+      "atlas_box": [
+        1408,
+        960,
+        1492,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2165",
+      "source_box": [
+        1807,
+        1479,
+        1836,
+        1497
+      ],
+      "registration_error": 2.6627,
+      "atlas_box": [
+        1536,
+        960,
+        1629,
+        1020
+      ]
+    },
+    {
+      "object": "Object 2166",
+      "source_box": [
+        1748,
+        1515,
+        1777,
+        1532
+      ],
+      "registration_error": 2.141,
+      "atlas_box": [
+        1664,
+        960,
+        1757,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2167",
+      "source_box": [
+        1982,
+        1443,
+        2008,
+        1460
+      ],
+      "registration_error": 3.5931,
+      "atlas_box": [
+        1792,
+        960,
+        1876,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2168",
+      "source_box": [
+        2037,
+        1408,
+        2067,
+        1425
+      ],
+      "registration_error": 9.632,
+      "atlas_box": [
+        1920,
+        960,
+        2016,
+        1017
+      ]
+    },
+    {
+      "object": "Object 2169",
+      "source_box": [
+        2043,
+        1336,
+        2072,
+        1354
+      ],
+      "registration_error": 3.9484,
+      "atlas_box": [
+        0,
+        1056,
+        93,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2170",
+      "source_box": [
+        1984,
+        1229,
+        2012,
+        1247
+      ],
+      "registration_error": 0.6601,
+      "atlas_box": [
+        128,
+        1056,
+        218,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2171",
+      "source_box": [
+        2219,
+        1016,
+        2248,
+        1033
+      ],
+      "registration_error": 2.7241,
+      "atlas_box": [
+        256,
+        1056,
+        349,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2172",
+      "source_box": [
+        2279,
+        1051,
+        2309,
+        1069
+      ],
+      "registration_error": 4.3327,
+      "atlas_box": [
+        384,
+        1056,
+        480,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2173",
+      "source_box": [
+        2457,
+        1087,
+        2487,
+        1104
+      ],
+      "registration_error": 2.1926,
+      "atlas_box": [
+        512,
+        1056,
+        608,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2174",
+      "source_box": [
+        2279,
+        1265,
+        2308,
+        1282
+      ],
+      "registration_error": 5.821,
+      "atlas_box": [
+        640,
+        1056,
+        733,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2175",
+      "source_box": [
+        2340,
+        1301,
+        2370,
+        1318
+      ],
+      "registration_error": 0.1704,
+      "atlas_box": [
+        768,
+        1056,
+        864,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2176",
+      "source_box": [
+        2222,
+        1372,
+        2251,
+        1389
+      ],
+      "registration_error": 0.9022,
+      "atlas_box": [
+        896,
+        1056,
+        989,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2177",
+      "source_box": [
+        2162,
+        1479,
+        2192,
+        1497
+      ],
+      "registration_error": 4.7709,
+      "atlas_box": [
+        1024,
+        1056,
+        1120,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2178",
+      "source_box": [
+        2459,
+        1443,
+        2488,
+        1461
+      ],
+      "registration_error": 1.7174,
+      "atlas_box": [
+        1152,
+        1056,
+        1245,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2179",
+      "source_box": [
+        2398,
+        1550,
+        2424,
+        1567
+      ],
+      "registration_error": 6.9843,
+      "atlas_box": [
+        1280,
+        1056,
+        1364,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2180",
+      "source_box": [
+        2460,
+        1586,
+        2489,
+        1603
+      ],
+      "registration_error": 1.4119,
+      "atlas_box": [
+        1408,
+        1056,
+        1501,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2181",
+      "source_box": [
+        1806,
+        1692,
+        1836,
+        1709
+      ],
+      "registration_error": 2.4846,
+      "atlas_box": [
+        1536,
+        1056,
+        1632,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2182",
+      "source_box": [
+        1925,
+        1621,
+        1952,
+        1639
+      ],
+      "registration_error": 3.6626,
+      "atlas_box": [
+        1664,
+        1056,
+        1751,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2183",
+      "source_box": [
+        2101,
+        1586,
+        2131,
+        1603
+      ],
+      "registration_error": 5.2606,
+      "atlas_box": [
+        1792,
+        1056,
+        1888,
+        1113
+      ]
+    },
+    {
+      "object": "Object 2184",
+      "source_box": [
+        1864,
+        1728,
+        1891,
+        1746
+      ],
+      "registration_error": 8.6865,
+      "atlas_box": [
+        1920,
+        1056,
+        2007,
+        1116
+      ]
+    },
+    {
+      "object": "Object 2185",
+      "source_box": [
+        1928,
+        1764,
+        1952,
+        1782
+      ],
+      "registration_error": 3.2627,
+      "atlas_box": [
+        0,
+        1152,
+        78,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2186",
+      "source_box": [
+        2220,
+        1728,
+        2247,
+        1746
+      ],
+      "registration_error": 5.3334,
+      "atlas_box": [
+        128,
+        1152,
+        215,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2187",
+      "source_box": [
+        2280,
+        1621,
+        2310,
+        1639
+      ],
+      "registration_error": 4.8855,
+      "atlas_box": [
+        256,
+        1152,
+        352,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2188",
+      "source_box": [
+        2399,
+        1693,
+        2428,
+        1710
+      ],
+      "registration_error": 4.8203,
+      "atlas_box": [
+        384,
+        1152,
+        477,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2189",
+      "source_box": [
+        2280,
+        1764,
+        2307,
+        1782
+      ],
+      "registration_error": 6.9379,
+      "atlas_box": [
+        512,
+        1152,
+        599,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2190",
+      "source_box": [
+        1336,
+        1194,
+        1355,
+        1211
+      ],
+      "registration_error": 2.7193,
+      "atlas_box": [
+        640,
+        1152,
+        703,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2191",
+      "source_box": [
+        1693,
+        1194,
+        1712,
+        1211
+      ],
+      "registration_error": 1.2939,
+      "atlas_box": [
+        768,
+        1152,
+        831,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2192",
+      "source_box": [
+        1984,
+        1158,
+        2012,
+        1176
+      ],
+      "registration_error": 0.3428,
+      "atlas_box": [
+        896,
+        1152,
+        986,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2193",
+      "source_box": [
+        2041,
+        1194,
+        2070,
+        1211
+      ],
+      "registration_error": 5.5145,
+      "atlas_box": [
+        1024,
+        1152,
+        1117,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2194",
+      "source_box": [
+        1330,
+        695,
+        1359,
+        712
+      ],
+      "registration_error": 1.2764,
+      "atlas_box": [
+        1152,
+        1152,
+        1245,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2195",
+      "source_box": [
+        1331,
+        767,
+        1359,
+        784
+      ],
+      "registration_error": 1.9795,
+      "atlas_box": [
+        1280,
+        1152,
+        1370,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2196",
+      "source_box": [
+        1392,
+        802,
+        1411,
+        819
+      ],
+      "registration_error": 3.8673,
+      "atlas_box": [
+        1408,
+        1152,
+        1471,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2197",
+      "source_box": [
+        1508,
+        731,
+        1537,
+        749
+      ],
+      "registration_error": 0.7454,
+      "atlas_box": [
+        1536,
+        1152,
+        1629,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2198",
+      "source_box": [
+        1747,
+        659,
+        1776,
+        676
+      ],
+      "registration_error": 1.7989,
+      "atlas_box": [
+        1664,
+        1152,
+        1757,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2199",
+      "source_box": [
+        1863,
+        588,
+        1892,
+        605
+      ],
+      "registration_error": 3.8754,
+      "atlas_box": [
+        1792,
+        1152,
+        1885,
+        1209
+      ]
+    },
+    {
+      "object": "Object 2200",
+      "source_box": [
+        1924,
+        553,
+        1953,
+        571
+      ],
+      "registration_error": 2.8695,
+      "atlas_box": [
+        1920,
+        1152,
+        2013,
+        1212
+      ]
+    },
+    {
+      "object": "Object 2201",
+      "source_box": [
+        1924,
+        694,
+        1954,
+        712
+      ],
+      "registration_error": 0.8875,
+      "atlas_box": [
+        0,
+        1248,
+        96,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2202",
+      "source_box": [
+        1865,
+        730,
+        1894,
+        748
+      ],
+      "registration_error": 2.8566,
+      "atlas_box": [
+        128,
+        1248,
+        221,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2203",
+      "source_box": [
+        1687,
+        766,
+        1715,
+        784
+      ],
+      "registration_error": 0.7238,
+      "atlas_box": [
+        256,
+        1248,
+        346,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2204",
+      "source_box": [
+        1744,
+        802,
+        1773,
+        819
+      ],
+      "registration_error": 3.4636,
+      "atlas_box": [
+        384,
+        1248,
+        477,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2205",
+      "source_box": [
+        2041,
+        837,
+        2070,
+        854
+      ],
+      "registration_error": 4.0861,
+      "atlas_box": [
+        512,
+        1248,
+        605,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2206",
+      "source_box": [
+        1390,
+        659,
+        1418,
+        677
+      ],
+      "registration_error": 1.3604,
+      "atlas_box": [
+        640,
+        1248,
+        730,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2207",
+      "source_box": [
+        1568,
+        552,
+        1596,
+        570
+      ],
+      "registration_error": 1.2518,
+      "atlas_box": [
+        768,
+        1248,
+        858,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2208",
+      "source_box": [
+        1569,
+        624,
+        1598,
+        641
+      ],
+      "registration_error": 1.1069,
+      "atlas_box": [
+        896,
+        1248,
+        989,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2209",
+      "source_box": [
+        1625,
+        374,
+        1654,
+        392
+      ],
+      "registration_error": 3.2328,
+      "atlas_box": [
+        1024,
+        1248,
+        1117,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2210",
+      "source_box": [
+        1626,
+        516,
+        1656,
+        534
+      ],
+      "registration_error": 1.8722,
+      "atlas_box": [
+        1152,
+        1248,
+        1248,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2211",
+      "source_box": [
+        1686,
+        409,
+        1716,
+        427
+      ],
+      "registration_error": 1.0881,
+      "atlas_box": [
+        1280,
+        1248,
+        1376,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2212",
+      "source_box": [
+        1745,
+        445,
+        1775,
+        463
+      ],
+      "registration_error": 1.9821,
+      "atlas_box": [
+        1408,
+        1248,
+        1504,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2213",
+      "source_box": [
+        1806,
+        481,
+        1835,
+        498
+      ],
+      "registration_error": 2.0068,
+      "atlas_box": [
+        1536,
+        1248,
+        1629,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2214",
+      "source_box": [
+        1927,
+        339,
+        1955,
+        356
+      ],
+      "registration_error": 4.8804,
+      "atlas_box": [
+        1664,
+        1248,
+        1754,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2215",
+      "source_box": [
+        1920,
+        268,
+        1949,
+        286
+      ],
+      "registration_error": 2.3872,
+      "atlas_box": [
+        1792,
+        1248,
+        1885,
+        1308
+      ]
+    },
+    {
+      "object": "Object 2216",
+      "source_box": [
+        1093,
+        482,
+        1122,
+        499
+      ],
+      "registration_error": 1.4904,
+      "atlas_box": [
+        1920,
+        1248,
+        2013,
+        1305
+      ]
+    },
+    {
+      "object": "Object 2217",
+      "source_box": [
+        1272,
+        516,
+        1300,
+        534
+      ],
+      "registration_error": 3.9176,
+      "atlas_box": [
+        0,
+        1344,
+        90,
+        1404
+      ]
+    },
+    {
+      "object": "Object 2218",
+      "source_box": [
+        1390,
+        588,
+        1419,
+        605
+      ],
+      "registration_error": 1.263,
+      "atlas_box": [
+        128,
+        1344,
+        221,
+        1401
+      ]
+    },
+    {
+      "object": "Object 2219",
+      "source_box": [
+        917,
+        516,
+        947,
+        534
+      ],
+      "registration_error": 3.0981,
+      "atlas_box": [
+        256,
+        1344,
+        352,
+        1404
+      ]
+    },
+    {
+      "object": "Object 2220",
+      "source_box": [
+        1151,
+        374,
+        1181,
+        391
+      ],
+      "registration_error": 1.8498,
+      "atlas_box": [
+        384,
+        1344,
+        480,
+        1401
+      ]
+    },
+    {
+      "object": "Object 2221",
+      "source_box": [
+        1330,
+        411,
+        1360,
+        428
+      ],
+      "registration_error": 2.1781,
+      "atlas_box": [
+        512,
+        1344,
+        608,
+        1401
+      ]
+    },
+    {
+      "object": "Object 2222",
+      "source_box": [
+        1391,
+        445,
+        1419,
+        463
+      ],
+      "registration_error": 3.8791,
+      "atlas_box": [
+        640,
+        1344,
+        730,
+        1404
+      ]
+    },
+    {
+      "object": "Object 2223",
+      "source_box": [
+        1449,
+        482,
+        1478,
+        499
+      ],
+      "registration_error": 6.7728,
+      "atlas_box": [
+        768,
+        1344,
+        861,
+        1401
+      ]
+    },
+    {
+      "object": "Object 2224",
+      "source_box": [
+        794,
+        303,
+        823,
+        320
+      ],
+      "registration_error": 3.9718,
+      "atlas_box": [
+        896,
+        1344,
+        989,
+        1401
+      ]
+    }
+  ]
+}

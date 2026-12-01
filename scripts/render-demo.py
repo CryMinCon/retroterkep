@@ -17,30 +17,36 @@ def ease(x):return (1-math.cos(math.pi*max(0,min(1,x))))/2
 source=Image.open(A/'terkep.webp').convert('RGBA'); CW,CH=source.size
 sx,sy=CW/761,CH/530
 circles=json.loads((A/'psd_apertures.json').read_text());old=json.loads((A/'original_apertures.json').read_text())
-selected={'Budapest':(69,'87'),'Győr':(44,'206'),'Pécs':(166,'175'),'Szeged':(151,'91'),'Debrecen':(68,'180')}
+selected={'Budapest':(69,'85'),'Győr':(44,'208'),'Pécs':(166,'207'),'Szeged':(151,'86'),'Debrecen':(68,'192')}
 def nearest(b):
  x,y=(b[0]+b[2]-1)/2*sx,(b[1]+b[3]-1)/2*sy
  return min(circles,key=lambda c:(center(c['box'])[0]-x)**2+(center(c['box'])[1]-y)**2)
-chosen={};ids={v[0] for v in selected.values()}
-for idx,c in enumerate(old):
- x0,y0,x1,y1=c['box'];w=x1-x0;h=y1-y0
- if idx not in ids and (x0<94 or y0<30 or y1>517 or not .75<w/h<1.35 or c['area']<35 or c['density']>.86):continue
- circ=nearest(c['box']);cx,cy=center(circ['box']);ox,oy=(x0+x1-1)/2*sx,(y0+y1-1)/2*sy
- if (cx-ox)**2+(cy-oy)**2<28**2:chosen[circ['name']]=circ
+registration=json.loads((A/'insert-registration.json').read_text())
+atlas=Image.open(A/'insert-glyphs.webp').convert('RGBA')
+by_object={c['name']:c for c in circles}
+# All 232 distance apertures, including the surrounding countries.
+chosen={entry['object']:by_object[entry['object']] for entry in registration['glyphs']}
 # Bind city names to the reviewed vector apertures, not nearest scan detections.
 window_objects = {
  'Budapest':'Object 2123', 'Győr':'Object 2045', 'Pécs':'Object 2106',
  'Szeged':'Object 2158', 'Debrecen':'Object 2023'
 }
-by_object={c['name']:c for c in circles}
 windows={city:by_object[object_name] for city,object_name in window_objects.items()}
 for window in windows.values():chosen[window['name']]=window
 mask=Image.new('L',source.size);md=ImageDraw.Draw(mask)
 for c in chosen.values():md.ellipse(c['box'],fill=255)
 slot=[(x*sx,y*sy) for x,y in json.loads((A/'globe_slot.json').read_text())];md.polygon(slot,fill=255)
 front=source.copy();front.putalpha(ImageChops.invert(mask))
-printed=Image.new('RGBA',source.size);pd=ImageDraw.Draw(printed)
-for n,c in windows.items():pd.text(center(c['box']),selected[n][1],font=font(23,True),fill='#262532',anchor='mm')
+printed=Image.new('RGBA',source.size)
+# Preserve the actual outlined PDF glyphs. Center and fit each original number
+# in its aperture so adjacent origin columns cannot leak into a round opening.
+for entry in registration['glyphs']:
+ glyph=atlas.crop(entry['atlas_box']);glyph=glyph.crop(glyph.getbbox())
+ is_zero=abs(glyph.width/glyph.height-1)<.12
+ scale=min(37/glyph.width,(19 if is_zero else 26)/glyph.height)
+ glyph=glyph.resize((round(glyph.width*scale),round(glyph.height*scale)),Image.Resampling.LANCZOS)
+ x,y=center(by_object[entry['object']]['box'])
+ printed.alpha_composite(glyph,(round(x-glyph.width/2),round(y-glyph.height/2)))
 text=Image.new('RGBA',(250,70));d=ImageDraw.Draw(text);d.text((125,35),'Kecskemét',font=font(30,True),fill='#272532',anchor='mm')
 text=text.crop(text.getbbox()).rotate(72,Image.Resampling.BICUBIC,expand=True)
 gx,gy=(min(p[0] for p in slot)+max(p[0] for p in slot))/2,(min(p[1] for p in slot)+max(p[1] for p in slot))/2
@@ -65,7 +71,7 @@ base=Image.new('RGBA',(W,H),CREAM);d=ImageDraw.Draw(base);d.rectangle((0,0,W,6),
 d.text((35,26),'RetroTérkép',font=font(32,True),fill=INK)
 d.text((375,26),'VÁLASSZ VÁROST. OLVASD LE A TÁVOLSÁGOT.',font=font(27,True),fill=INK)
 d.text((375,76),'A betétlap jobbra csúszik · a nagyító mutatja a részleteket',font=font(23),fill=MUTED)
-d.text((35,1152),'Szemléltető minta · Az öt kiemelt távolság közelítő bemutatóadat.',font=font(19),fill=MUTED)
+d.text((35,1152),'Az eredeti betétlap nyomtatott adatai · Minden kilométerablakban látható érték.',font=font(19),fill=MUTED)
 shadow=Image.new('RGBA',(W,H));sd=ImageDraw.Draw(shadow);sd.rounded_rectangle((PX+4,PY+8,PX+FW+11,PY+FH+11),radius=4,fill=(41,37,92,65));base=Image.alpha_composite(base,shadow.filter(ImageFilter.GaussianBlur(9)))
 # Focus includes the actual city label and its neighbouring aperture.
 points={'Kecskemét':(gx,gy)}
@@ -148,9 +154,9 @@ def frame(t):
  return im.convert('RGB')
 def main():
  for t in [0,2.3,4.4,6.7,7.9,9.7,10.8,12.7,13.8,15.7,16.8,18.7,19.8,24.5]:frame(t).save(REVIEW/f'frame-{t}.jpg',quality=93)
- frame(7.9).save(OUT/'terkep-nagyitos-bemutato-v3.webp',quality=93,method=6)
+ frame(7.9).save(OUT/'terkep-teljes-betetlap-v4.webp',quality=93,method=6)
  if '--stills' in sys.argv:return
- command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-nagyitos-bemutato-v3.mp4')]
+ command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-teljes-betetlap-v4.mp4')]
  process=subprocess.Popen(command,stdin=subprocess.PIPE)
  stationary_frames={}
  for i in range(DURATION*FPS):
@@ -161,6 +167,6 @@ def main():
   if i%125==0:print(f'{i}/{DURATION*FPS}',flush=True)
  process.stdin.close()
  if process.wait()!=0:raise RuntimeError('ffmpeg failed')
- print('Done:',OUT/'terkep-nagyitos-bemutato-v3.mp4',flush=True)
+ print('Done:',OUT/'terkep-teljes-betetlap-v4.mp4',flush=True)
 
 if __name__ == "__main__":main()
