@@ -17,7 +17,10 @@ def ease(x):return (1-math.cos(math.pi*max(0,min(1,x))))/2
 source=Image.open(A/'terkep.webp').convert('RGBA'); CW,CH=source.size
 sx,sy=CW/761,CH/530
 circles=json.loads((A/'psd_apertures.json').read_text())
-selected={'Budapest':(69,'85'),'Győr':(44,'208'),'Pécs':(166,'207'),'Szeged':(151,'86'),'Debrecen':(68,'192')}
+sidebar=json.loads((A/'insert-sidebar.json').read_text())
+origins=sidebar['origins'];origin_distances=sidebar['distances']
+selected={city:(index,str(origin_distances[5][city])) for city,index in
+ [('Budapest',69),('Győr',44),('Pécs',166),('Szeged',151),('Debrecen',68)]}
 registration=json.loads((A/'insert-registration.json').read_text())
 by_object={c['name']:c for c in circles}
 # All 232 distance apertures, including the surrounding countries.
@@ -31,10 +34,18 @@ windows={city:by_object[object_name] for city,object_name in window_objects.item
 for window in windows.values():chosen[window['name']]=window
 mask=Image.new('L',source.size);md=ImageDraw.Draw(mask)
 for c in chosen.values():md.ellipse(c['box'],fill=255)
-slot=[(x*sx,y*sy) for x,y in json.loads((A/'globe_slot.json').read_text())];md.polygon(slot,fill=255)
-front=source.copy();front.putalpha(ImageChops.invert(mask))
+slot=[(x*sx,y*sy) for x,y in json.loads((A/'globe_slot.json').read_text())]
 gx,gy=(min(p[0] for p in slot)+max(p[0] for p in slot))/2,(min(p[1] for p in slot)+max(p[1] for p in slot))/2
-origins=['Mosonmagyaróvár','Miskolc','Komárom','Kiskunhalas','Keszthely','Kecskemét','Kaposvár','Jászberény','Hódmezővásárhely']
+# Replace the hand-traced, irregular outline with a precise rounded rectangle.
+# Supersampling keeps its two parallel edges smooth beneath the magnifier.
+slot_shape=Image.new('L',(218*4,34*4))
+ImageDraw.Draw(slot_shape).rounded_rectangle((0,0,slot_shape.width-1,slot_shape.height-1),radius=8*4,fill=255)
+slot_shape=slot_shape.rotate(72,Image.Resampling.BICUBIC,expand=True)
+slot_shape=slot_shape.resize((round(slot_shape.width/4),round(slot_shape.height/4)),Image.Resampling.LANCZOS)
+slot_mask=Image.new('L',source.size)
+slot_mask.paste(slot_shape,(round(gx-slot_shape.width/2),round(gy-slot_shape.height/2)))
+mask=ImageChops.lighter(mask,slot_mask)
+front=source.copy();front.putalpha(ImageChops.invert(mask))
 reg=registration['registration'];PITCH=reg['column_pitch'];DX=math.ceil(8*PITCH)
 # The uncut PDF panel is ONE moving piece of paper. Do not mask it before
 # translation: every following name and every following value must travel
@@ -67,6 +78,12 @@ def sheet_column(t):
   step=min(2,int((t-28.7)/1.2));fraction=(t-28.7)-step*1.2
   return 5+step+ease(fraction/.8)
  return 8.
+def sidebar_values(t):
+ column=sheet_column(t)
+ # An intermediate position shows parts of two columns. Only a registered
+ # origin can claim a complete set of distances in the external readout.
+ if abs(column-round(column))>=.0001:return None
+ return origin_distances[round(column)]
 @lru_cache(4)
 def native_map(column):
  im=Image.new('RGBA',(CW+DX+16,CH),CREAM)
@@ -130,6 +147,7 @@ def magnifier(im,scene,point,opacity):
  return Image.alpha_composite(im,layer)
 def frame(t):
  column=round(sheet_column(t),5);reading=9.7<=t<28.7
+ values=sidebar_values(t)
  scene=native_map(column);im=base.copy()
  im.alpha_composite(scaled_map(column),(PX,PY))
  d=ImageDraw.Draw(im);d.rectangle((PX-1,PY-1,PX+FW+1,PY+FH+1),outline=INK,width=2)
@@ -153,7 +171,7 @@ def frame(t):
   yy=544+j*78;active=city==name and reading
   d.rounded_rectangle((1312,yy-9,1566,yy+54),radius=9,fill=YELLOW if active else '#f0eaf5')
   d.text((1326,yy),city,font=font(20,active),fill=INK)
-  if reading:d.text((1549,yy+29),value+' km',font=font(17,active),fill=PINK if active else MUTED,anchor='rm')
+  if values:d.text((1549,yy+29),str(values[city])+' km',font=font(17,active),fill=PINK if active else MUTED,anchor='rm')
  if lens and lens[2]>0:im=magnifier(im,scene,lens[1],lens[2])
  d=ImageDraw.Draw(im)
  if t<7.7:phase='CSÚSZTATÁS KÖZBEN A VÁROSNEVEK ÉS A SZÁMOK EGYÜTT MOZOGNAK'
@@ -165,10 +183,10 @@ def frame(t):
  d.text((800,1075),phase,font=font(23,True),fill=CREAM,anchor='mm')
  return im.convert('RGB')
 def main():
- for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v5-{t}.jpg',quality=93)
- frame(14.2).save(OUT/'terkep-mozgo-betetlap-v5.webp',quality=93,method=6)
+ for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v6-{t}.jpg',quality=93)
+ frame(14.2).save(OUT/'terkep-pontos-kivagas-v6.webp',quality=93,method=6)
  if '--stills' in sys.argv:return
- command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-mozgo-betetlap-v5.mp4')]
+ command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-pontos-kivagas-v6.mp4')]
  process=subprocess.Popen(command,stdin=subprocess.PIPE)
  stationary_frames={}
  for i in range(DURATION*FPS):
@@ -179,6 +197,6 @@ def main():
   if i%125==0:print(f'{i}/{DURATION*FPS}',flush=True)
  process.stdin.close()
  if process.wait()!=0:raise RuntimeError('ffmpeg failed')
- print('Done:',OUT/'terkep-mozgo-betetlap-v5.mp4',flush=True)
+ print('Done:',OUT/'terkep-pontos-kivagas-v6.mp4',flush=True)
 
 if __name__ == "__main__":main()

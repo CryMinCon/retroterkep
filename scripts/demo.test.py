@@ -68,5 +68,16 @@ class FocusReadoutTest(unittest.TestCase):
   for city,start in demo.stops[1:]:
    for offset in [.04,.2,.42,.68,.84]:
     self.assertIsNone(demo.lens_state(start+offset)[0],f'{city}: early distance during travel')
+ def test_sidebar_uses_the_printed_column_for_each_origin(self):
+  # Independently reviewed examples from the original nine-column PDF.
+  cases=[(0,'Szeged',25),(1.4,'Budapest',81),(2.2,'Pécs',41),
+         (3,'Debrecen',192),(3.8,'Pécs',129),(4.6,'Szeged',68),
+         (5.4,'Győr',44),(6.2,'Debrecen',101),(7,'Győr',39)]
+  for time,city,value in cases:
+   self.assertEqual(demo.sidebar_values(time)[city],value,f'{time}s: wrong original column')
+  self.assertEqual(demo.sidebar_values(14.2),{'Budapest':85,'Győr':208,'Pécs':207,'Szeged':86,'Debrecen':192})
+ def test_sidebar_does_not_assign_distances_between_origin_columns(self):
+  for time in [.95,1.8,8.5,29.1,30.1]:
+   self.assertIsNone(demo.sidebar_values(time),f'{time}s: mixed print columns shown as a complete readout')
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,80 @@
+{
+  "source": "betétlap magyar ó.pdf, lower-left panel; visually verified original printed columns",
+  "origins": [
+    "Mosonmagyaróvár",
+    "Miskolc",
+    "Komárom",
+    "Kiskunhalas",
+    "Keszthely",
+    "Kecskemét",
+    "Kaposvár",
+    "Jászberény",
+    "Hódmezővásárhely"
+  ],
+  "distances": [
+    {
+      "Budapest": 162,
+      "Győr": 39,
+      "Pécs": 286,
+      "Szeged": 327,
+      "Debrecen": 392
+    },
+    {
+      "Budapest": 184,
+      "Győr": 307,
+      "Pécs": 412,
+      "Szeged": 275,
+      "Debrecen": 101
+    },
+    {
+      "Budapest": 91,
+      "Győr": 44,
+      "Pécs": 245,
+      "Szeged": 262,
+      "Debrecen": 321
+    },
+    {
+      "Budapest": 146,
+      "Győr": 220,
+      "Pécs": 175,
+      "Szeged": 68,
+      "Debrecen": 242
+    },
+    {
+      "Budapest": 186,
+      "Győr": 135,
+      "Pécs": 129,
+      "Szeged": 301,
+      "Debrecen": 416
+    },
+    {
+      "Budapest": 85,
+      "Győr": 208,
+      "Pécs": 207,
+      "Szeged": 86,
+      "Debrecen": 192
+    },
+    {
+      "Budapest": 187,
+      "Győr": 206,
+      "Pécs": 41,
+      "Szeged": 221,
+      "Debrecen": 382
+    },
+    {
+      "Budapest": 81,
+      "Győr": 204,
+      "Pécs": 291,
+      "Szeged": 170,
+      "Debrecen": 166
+    },
+    {
+      "Budapest": 179,
+      "Győr": 301,
+      "Pécs": 247,
+      "Szeged": 25,
+      "Debrecen": 182
+    }
+  ],
+  "source_sha256": "e6229f3bacaaa68be78ca8d39602b01d7899b6abe6a8e78c612564bc781733e9"
+}
