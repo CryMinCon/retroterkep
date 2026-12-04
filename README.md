@@ -69,3 +69,14 @@ A v5 bemutató a teljes betétlappanelt (`insert-panel.webp`, a PDF alsó bal pa
 A v6 földgömbnyílása szabályos, párhuzamos oldalú, lekerekített sarkú téglalap, 72 fokban elfordítva és négyszeres felbontásból élsimítva. Az oldalsó listát az `insert-sidebar.json` eredeti, vizuálisan ellenőrzött 9 × 5 értéke vezérli. Minden beállított kiinduló városnál annak a nyomtatott oszlopát írjuk ki; a két oszlop közötti mozgás alatt nem rendelünk teljes értéksort egy kevert helyzethez. A Kecskeméthez tartozó nagyítós leolvasás ugyanezt az adatforrást használja.
 
 A v7 térkép sárga oszlopában a csonkolt RETRO felirat helyén a teljes 04-es (rózsaszín–krém) logó szerepel. Az eredeti alcím és országfelirat a logó fölött marad, a teljes fejléc a sárga oszlopon belül van. A logó a földgömb és a nagyító útvonala alatt helyezkedik el, így egyik sem takarja. A változtatás az animált térkép rögzített előlapjának elrendezési eleme; az eredeti adatgrafika és a betétlap továbbra is változatlan forrásból készül.
+
+
+## Adatkezelés és ÁSZF – 2026. december 4.
+
+Elkészült a `/adatkezeles.html` és az `/aszf.html` részletes, nyomtatható **tervezete**, saját jogi oldali stílussal. Mindkettő a főoldal láblécéből elérhető; az ajánlatkérő rövid tájékoztatója a teljes adatkezelési szövegre mutat. A checkbox a tájékoztató megismerését rögzíti, nem marketing-hozzájárulást; az ajánlatkérés továbbra sem rendelés. A tervezetek `noindex` jelölésűek, nem szerepelnek a sitemapben.
+
+A cégazonosítás, a vevőkör, a fizetési/átadási folyamat és a valós szolgáltatói adatkezelés megerősítése még szükséges. A megőrzési javaslat nem bizonyít beállított automatikus törlést. A véglegesítés konkrét kérdései és forrásai: [docs/legal/VEGLEGESITES.md](docs/legal/VEGLEGESITES.md). A dokumentumok addig nem tekinthetők hatályos, végleges szabályzatnak.
+
+**A felhasználó kérése szerint a módosítás csak GitHubra kerül. Netlify-publikálás vagy fiókbeli módosítás nem történt.** A korábbi telepítési leírás nem felhatalmazás új deployra.
+
+Forrásellenőrzés: a build és a három meglévő teszt sikeres; a két jogi oldal címei, azonosítói, belső hivatkozásai, helyi fájljai és tervezetjelzése ellenőrizve. A böngészős asztali/mobil látványellenőrzést a helyi előnézet elérési akadálya miatt nem lehetett befejezni. A GitHub-commit `[skip netlify]` jelölést kap a kapcsolt automatikus Netlify-build kihagyásához.

@@ -1,0 +1,47 @@
+@font-face{font-family:Open Sans;src:url('/assets/fonts/OpenSans-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Open Sans;src:url('/assets/fonts/OpenSans-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+:root{color-scheme:light;--ink:#29255c;--cream:#fffaed;--pink:#bb1c5c;--yellow:#ffe45c}
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.8 'Open Sans',Arial,sans-serif}
+a{color:var(--pink);text-underline-offset:4px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.legal-header{border-top:5px solid var(--pink);border-bottom:1px solid #29255c30}
+.legal-header-inner,.legal-footer-inner{max-width:1120px;margin:auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.legal-brand{display:flex;align-items:center;gap:20px;color:var(--ink);font-weight:800;text-decoration:none}
+.legal-brand img{display:block;width:130px;height:87px;object-fit:contain}
+.legal-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+main{max-width:1120px;margin:auto;padding:48px 28px 72px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--pink);margin:0 0 12px}
+h1{font-size:clamp(29px,4.4vw,48px);line-height:1.15;letter-spacing:-.045em;margin:0 0 20px;overflow-wrap:anywhere}
+h2{font-size:24px;line-height:1.35;letter-spacing:-.025em;margin:0 0 18px}
+h3{font-size:18px;line-height:1.45;margin:22px 0 10px}
+p{margin:0 0 16px}
+ul,ol{padding-left:24px;margin:12px 0 20px}
+li{margin:8px 0}
+.legal-meta{font-size:13px;margin:0 0 25px;color:#625c70}
+.draft-notice{border:2px solid var(--ink);border-left:8px solid var(--pink);background:#fff0c1;padding:20px 24px;margin:28px 0}
+.draft-notice p:last-child{margin:0}
+.draft-notice strong{display:block;margin-bottom:8px}
+.legal-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start}
+.toc{border-top:4px solid var(--pink);padding-top:18px;font-size:14px}
+.toc h2{font-size:17px}
+.toc ol{padding-left:20px;margin-bottom:0}
+.toc a{color:var(--ink)}
+.legal-content{min-width:0}
+.legal-content section{padding:0 0 30px;margin:0 0 32px;border-bottom:1px solid #29255c30;scroll-margin-top:24px}
+dl{margin:20px 0}
+dt{font-weight:800;font-size:13px;color:#625c70;margin-top:12px}
+dd{margin:0;overflow-wrap:anywhere}
+.table-scroll{overflow-x:auto;margin:20px 0;border:1px solid #29255c50}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:550px}
+caption{text-align:left;padding:14px;background:#eae3f8;font-weight:800}
+th,td{text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #29255c30}
+th{background:#eae3f8;font-weight:800}
+tr:last-child td{border-bottom:0}
+.pending{background:#fff0c1;border-left:3px solid var(--pink);padding:12px 16px;font-size:14px}
+.legal-footer{border-top:1px solid #29255c30;font-size:13px}
+.legal-footer p{margin:0}
+@media(max-width:760px){.legal-layout{grid-template-columns:1fr;gap:30px}.toc{background:#eae3f860;padding:18px 22px}.toc ol{columns:2;column-gap:35px}.toc li{break-inside:avoid}.legal-brand{gap:10px;font-size:13px}.legal-header-inner{align-items:flex-start;flex-direction:column;gap:8px}.legal-brand img{width:100px;height:67px}main{padding-top:32px}.legal-footer-inner{align-items:flex-start;flex-direction:column;gap:12px}}
+@media(max-width:430px){.legal-header-inner,.legal-footer-inner,main{padding-left:20px;padding-right:20px}.toc ol{columns:1}.draft-notice{padding:16px}.legal-nav{gap:12px;font-size:13px}h2{font-size:22px}}
+@media print{@page{margin:18mm}body{background:white;color:black;font-size:10pt;line-height:1.5}.legal-header,.toc,.legal-footer{display:none}main{max-width:none;padding:0}.legal-layout{display:block}.draft-notice{background:white;border:2px solid black;break-inside:avoid}h1{font-size:24pt}h2{font-size:15pt;break-after:avoid}.legal-content section{margin-bottom:20px;padding-bottom:15px}.table-scroll{overflow:visible}table{min-width:0;font-size:9pt}tr{break-inside:avoid}a{color:inherit}.pending{background:white;border-color:black}h3{break-after:avoid}}
