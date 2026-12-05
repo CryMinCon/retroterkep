@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /koszonjuk.html
 Sitemap: https://retroterkep.hu/sitemap.xml

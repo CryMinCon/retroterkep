@@ -9,6 +9,9 @@ const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const pages=['index.html','koszonjuk.html','404.html','mukodes/index.html','adatkezeles.html','aszf.html'];
 for(const page of pages){
   const source=fs.readFileSync(path.join(dist,page),'utf8');
+  for(const [,json] of source.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)){
+    assert.doesNotThrow(()=>JSON.parse(json),`${page}: invalid structured data JSON`);
+  }
   const ids=[...source.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
   assert.equal(new Set(ids).size,ids.length,`${page}: duplicate IDs`);
   for(const [,url] of source.matchAll(/\b(?:src|href)="([^"]+)"/g)){

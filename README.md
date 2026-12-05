@@ -80,3 +80,29 @@ A cégazonosítás, a vevőkör, a fizetési/átadási folyamat és a valós szo
 **A felhasználó kérése szerint a módosítás csak GitHubra kerül. Netlify-publikálás vagy fiókbeli módosítás nem történt.** A korábbi telepítési leírás nem felhatalmazás új deployra.
 
 Forrásellenőrzés: a build és a három meglévő teszt sikeres; a két jogi oldal címei, azonosítói, belső hivatkozásai, helyi fájljai és tervezetjelzése ellenőrizve. A böngészős asztali/mobil látványellenőrzést a helyi előnézet elérési akadálya miatt nem lehetett befejezni. A GitHub-commit `[skip netlify]` jelölést kap a kapcsolt automatikus Netlify-build kihagyásához.
+
+
+## Technikai SEO-javítás – 2026. december 5.
+
+- A köszönőoldal továbbra is `noindex` meta- és HTTP-fejlécet kap; a robots.txt már nem akadályozza a feltérképezését, így a kereső olvashatja a kizáró jelzést. A köszönőoldal és a jogi tervezetek nem szerepelnek a sitemapben.
+- A `/mukodes/` oldal WebPage leírása egy VideoObject fő entitást tartalmaz. A név, leírás, poszter és MP4 a valódi bemutatóhoz kapcsolódik; a 34 másodperces hossz és az 1600 × 1200 felbontás a fájlból ellenőrzött. Nincsenek kitalált nézettségek, értékelések vagy céges hitelesítések.
+- Az `uploadDate` és a videós sitemap `publication_date` értéke a v7 MP4 első, nyilvános forrásbeli feltöltésének időpontja: `2026-12-01T13:18:00Z`, commit: `95842a32245504dbdc4aafe4470aed4b97328960`. Ez az adott videófájl feltöltési előzménye, nem a saját domain vagy a Netlify telepítésének igazolása. Új videóverziónál a forrás, a poszter, a dátum és a leírás együtt frissítendő.
+- A meglévő sitemap a bemutatóoldalhoz videós kiegészítést tartalmaz; a főoldal címe és H1-e változatlan. A látható történeti tartalom bővítését a következő szakasz részletezi. A bemutató megosztási metaadatai a videófájlra is mutatnak.
+- A build az összes vizsgált HTML-oldalon ellenőrzi a JSON-LD olvashatóságát is. A Google általi elfogadás és a bővített megjelenés nem garantált.
+
+Ez a módosítás csak GitHubra mentendő, `[skip netlify]` commitjelöléssel. Valós Netlify-telepítés, domain-/HTTP-vizsgálat, PageSpeed-mérés, Google Rich Results Test és Search Console-indexelés most nem történt. A feltérképezhetőség éles ellenőrzése és a sitemap Search Console-beli beküldése publikálás után szükséges. A technikai SEO-rész metaadatokat, robots.txt-t, sitemapet, dokumentációt és buildellenőrzést érint. A tartalmi bővítés új, a meglévő arculathoz illő történeti szakaszt ad a főoldalhoz.
+
+Hivatalos háttér: [Google noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing), [VideoObject](https://developers.google.com/search/docs/appearance/structured-data/video), [videós sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps).
+
+
+## Tartalmi bővítés – a térkép története, 2026. december 5.
+
+A főoldal a bemutatkozás és a működési videó között önálló, nyitott történeti szakaszt kapott (`#tortenet`). A szöveg a papíralapú távolságkeresés élményéről, a csúszó betétlap működéséről, a rendelkezésre bocsátott archív reklámhátoldalakról és a mai céges felhasználásról szól. A három rövid előnykártya részletesebb lett, és két új GYIK-válasz tisztázza a korabeli adatok, illetve a saját arculat és az archív példák viszonyát.
+
+A termék eredeti készítőjét, indulási évét, gyártástörténetét és a „Since 1990” felirat történeti alapját a felhasználó még nem erősítette meg. Ezeket a szöveg nem találja ki, és más kiadó távolságmutatójának történetét sem tulajdonítja ennek a terméknek. Az archív képek nem mai ügyfélajánlások. A konkrét eredettörténettel a szakasz később bővíthető.
+
+A változtatás az eredeti arculathoz illő, külön `story.css` fájlt használ; nincs új kép, betűkészlet, külső beágyazás vagy követőkód. A történet teljes szövege a statikus HTML-ben szerepel, olvasásához és keresőbeli feldolgozásához nem kell JavaScript. A főoldal sitemap-dátuma a tényleges tartalmi bővítéshez igazodott.
+
+Ellenőrzés: a build és a három meglévő teszt sikeres. A JSON-LD és a videós sitemap ugyanazt a forrásfájlt, posztert, időpontot és hosszt írja le; az XML feldolgozható, a helyi hivatkozások léteznek. A köszönőoldal megtartotta a `noindex` meta- és fejlécbeállítást.
+
+Helyi böngészős önellenőrzés: asztali nézet (1363 pixel), valamint 390, 320 és 768 pixeles, ugyanazt az oldalt betöltő helyi iframe-nézetek. A belső dokumentumok mért tartalomszélessége 375/305/753 pixel volt, azonos scrollWidth mellett; az új történeti címsor sem lógott túl. A mobilmenü nyitása/zárása és az ajánlatkérő adatkezelési ablakából való visszatérés működött, a beírt név megmaradt. Valódi ajánlatkérést nem küldtünk. A nézetellenőrzés a helyi előnézetre vonatkozik; nem Netlify-deploy vagy éles sebességmérés. A korábbi jogi tervezetek asztali/mobil vizuális ellenőrzését ez nem helyettesíti.
