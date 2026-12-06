@@ -3,11 +3,11 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://retroterkep.hu/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://retroterkep.hu/mukodes/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <video:video>
       <video:thumbnail_loc>https://retroterkep.hu/mukodes/terkep-04-logo-v7.webp</video:thumbnail_loc>
       <video:title>Így működik a távolságmutató térkép</video:title>

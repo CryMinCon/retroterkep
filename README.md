@@ -58,9 +58,9 @@ A nagyító mozgatása közben nincs célváros- és km-kiírás: az csak a meg�
 
 Pécs: Object 2106, Debrecen: Object 2023 – a városnevek bal oldalán lévő, kézzel ellenőrzött nyílások. A térbeli regresszióteszt a helyes ablakban látható és a régi helyen hiányzó számképet is ellenőrzi.
 
-## Pop-art logók
+## Végleges logó
 
-A 9-es pop-art irány hat színváltozata maradt a honlapon, ékezetes „térkép” felirattal. A régi 39-es katalógus és képei eltávolítva. A színváltozatok `?logo=pop01` … `?logo=pop06` címmel megoszthatók; a korábbi vagy ismeretlen logóazonosítók az első pop-art változatra esnek vissza.
+A jóváhagyott **04-es, rózsaszín–krém pop-art logó** rögzítve szerepel a főoldalon, a láblécben, a működési bemutató, a köszönő- és a hibaoldal fejlécében, valamint a böngészőikonként. A jogi tervezetek már ezt a változatot használták. A logóválasztó és a hozzá tartozó JavaScript/CSS eltávolítva. A régi `?logo=...` címek is a végleges 04-es megjelenést adják; nincs URL-paraméterrel választható arculat. A korábbi képfájlok archív forrásként a tárolóban maradnak.
 
 A betétlap előkészítése: `python scripts/prepare-insert.py "betétlap magyar ó.pdf"` (PyMuPDF, NumPy, SciPy, Pillow). A nyomtatott számok körvonalait raszterizáljuk és illesztjük; nincs OCR-alapú számbecslés. Az eredeti PDF SHA-256 azonosítója és a 232 ablakhoz tartozó forráskivágás az `insert-registration.json` fájlban szerepel, a változatlan számjegygrafikák az `insert-glyphs.webp` atlaszban. Ez az atlasz az illesztés ellenőrzéséhez marad meg; a v5 animáció a teljes eredeti számsorokat tartalmazó panelt használja.
 
@@ -106,3 +106,14 @@ A változtatás az eredeti arculathoz illő, külön `story.css` fájlt használ
 Ellenőrzés: a build és a három meglévő teszt sikeres. A JSON-LD és a videós sitemap ugyanazt a forrásfájlt, posztert, időpontot és hosszt írja le; az XML feldolgozható, a helyi hivatkozások léteznek. A köszönőoldal megtartotta a `noindex` meta- és fejlécbeállítást.
 
 Helyi böngészős önellenőrzés: asztali nézet (1363 pixel), valamint 390, 320 és 768 pixeles, ugyanazt az oldalt betöltő helyi iframe-nézetek. A belső dokumentumok mért tartalomszélessége 375/305/753 pixel volt, azonos scrollWidth mellett; az új történeti címsor sem lógott túl. A mobilmenü nyitása/zárása és az ajánlatkérő adatkezelési ablakából való visszatérés működött, a beírt név megmaradt. Valódi ajánlatkérést nem küldtünk. A nézetellenőrzés a helyi előnézetre vonatkozik; nem Netlify-deploy vagy éles sebességmérés. A korábbi jogi tervezetek asztali/mobil vizuális ellenőrzését ez nem helyettesíti.
+
+
+## Végleges arculat és bemutatkozás – 2026. december 6.
+
+- A 04-es logó minden érintett oldalon rögzített, a logóválasztó megszűnt. A logócsere statikus HTML-ben szerepel, JavaScript nélkül is érvényes.
+- Új `#rolunk` szakasz és menüpont: a RetroTérkép célja, a többféle szolgáltatási területhez igazítható hátoldal, a látványtervező használata és a közvetlen ajánlatkérési folyamat. A kapcsolattartó továbbra is Faragó Ernő. Nem került be kitalált cégtörténet, alapítási év vagy ügyfélajánlás.
+- A hátoldaltervező színminták szerint választható, nem szakmák szerint; a mező felirata továbbra is „Szolgáltatási terület”. A mintákban szereplő szövegek átírhatók.
+- A december 5-i teljes történeti szöveg, a bővebb előnykártyák és GYIK, a SEO-metaadatok és a videós strukturált adatok megmaradnak. A saját domainre mutató canonical nem lett az előnézeti Netlify-címre cserélve.
+- A jogi dokumentumok továbbra is tervezetek; a Netlify Forms tényleges beérkezése és értesítési címzettje nincs ezzel a módosítással igazolva.
+
+A december 6-án korábban elkészült új Netlify-oldal az előző GitHub-verziót használja. **Ez a javítás csak GitHubra mentendő, `[skip netlify] [skip ci]` jelöléssel, új telepítés nélkül.** A korábbi, dátummal ellátott fejezetek történeti állapotleírások. Az új változat publikálásához később külön, tudatos telepítés szükséges.

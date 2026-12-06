@@ -12,3 +12,5 @@
 .story a{overflow-wrap:anywhere}
 @media(max-width:850px){.story-grid{grid-template-columns:1fr;gap:32px}.story-lead{max-width:65ch}.story-copy{max-width:none}}
 @media(max-width:640px){.story-intro h2{font-size:clamp(36px,9vw,54px);margin-bottom:24px}.story-lead{font-size:17px}.story-copy h3{font-size:23px}}
+
+.about{background:var(--soft-pink)}

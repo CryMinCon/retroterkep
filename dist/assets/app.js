@@ -112,32 +112,3 @@ form.addEventListener('submit', async event => {
   } finally {clearTimeout(timeout);}
 });
 
-// Six shareable color variants of the selected pop-art logo.
-import {logoConcepts} from './logos/catalog.js?v=20261201-popart';
-const logoButtons = document.querySelectorAll('[data-logo-option]');
-function selectLogo(key, updateUrl = false) {
-  if (!Object.hasOwn(logoConcepts, key)) key = 'pop01';
-  const concept = logoConcepts[key];
-  document.documentElement.classList.remove('badge-logo-preview');
-  document.querySelectorAll('[data-logo-artwork]').forEach(artwork => {
-    artwork.className = `logo-artwork logo-artwork--${key}`;
-    const image = artwork.querySelector('img');
-    image.width = concept.width;
-    image.height = concept.height;
-    image.alt = `RetroTérkép – ${concept.name} pop-art logó`;
-    image.src = concept.src;
-  });
-  logoButtons.forEach(button => {
-    const active = button.dataset.logoOption === key;
-    button.classList.toggle('selected', active);
-    button.setAttribute('aria-pressed', String(active));
-  });
-  document.querySelector('#logo-current').textContent = `Kiválasztva: ${concept.name}`;
-  const url = new URL(window.location.href);
-  url.searchParams.set('logo', key);
-  document.querySelector('#logo-version-link').href = `${url.pathname}${url.search}#logok`;
-  if (updateUrl) window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
-}
-logoButtons.forEach(button => button.addEventListener('click', () => selectLogo(button.dataset.logoOption, true)));
-selectLogo(new URL(window.location.href).searchParams.get('logo'));
-window.addEventListener('popstate', () => selectLogo(new URL(window.location.href).searchParams.get('logo')));
