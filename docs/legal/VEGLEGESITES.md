@@ -1,6 +1,6 @@
 # RetroTérkép – jogi dokumentumok véglegesítése
 
-Állapot: 2026. december 4. **Első tervezet. Nem hatályos ÁSZF és nem végleges adatkezelési tájékoztató.** A kért munka a GitHub-forrásra korlátozódik. Netlify-beállítás, éles publikálás, valódi űrlapbeküldés és szolgáltatói fiókellenőrzés nem része ennek a módosításnak.
+Állapot: 2026. december 6. **Második tervezet. Nem hatályos ÁSZF és nem végleges adatkezelési tájékoztató.** A felhasználó megerősítette, hogy az eladó és az adatkezelő a FEDAR TRANS Kft. Az alábbi nyitott kérdések közül ez a szerep tisztázott; a pontos cégadatok, a megőrzési rend és a szolgáltatók további ellenőrzése még szükséges. A korábbi Netlify-előnézet nem igazolja az űrlap kézbesítését vagy a szolgáltatói szerződések állapotát. Ez a módosítás GitHubra mentendő, új Netlify-telepítés nélkül.
 
 ## Elkészült fájlok
 
@@ -15,7 +15,7 @@
 
 | Téma | Jelenlegi bizonyíték / nyitott kérdés | Véglegesítéshez szükséges lépés |
 | --- | --- | --- |
-| Eladó és adatkezelő | A honlapon FEDAR TRANS Kft.; nyilvános, nem hitelesített cégadat: FEDAR TRANS Szállítmányozási és Fuvarozási Kft., 6000 Kecskemét, Máriahegy tanya 41/D., 03-09-126888, 24752866-2-03. | Friss hivatalos cégadatok és az eladói/adatkezelői minőség megerősítése; cégbíróság és levelezési cím ellenőrzése. A forrásból nem állapítható meg a képviseleti jogosultság. |
+| Eladó és adatkezelő | A felhasználó 2026. december 6-án megerősítette: FEDAR TRANS Kft.; nyilvános, nem hitelesített cégadat: FEDAR TRANS Szállítmányozási és Fuvarozási Kft., 6000 Kecskemét, Máriahegy tanya 41/D., 03-09-126888, 24752866-2-03. | Friss hivatalos cégadatok, cégbíróság és levelezési cím ellenőrzése. Az eladói/adatkezelői minőség megerősítve. A forrásból nem állapítható meg a képviseleti jogosultság. |
 | Kapcsolat | Faragó Ernő, info@retroterkep.hu, +36 70 600 5790 szerepel az oldalon. | Panaszkezelési és adatvédelmi ügyintézés felelőse, elérhetőségek ellenőrzése. A kapcsolattartó nem automatikusan ügyvezető. |
 | Vevőkör | Céges reklámajándék, kötelező cégnévmező. Fogyasztók kiszolgálása nincs megerősítve. | Csak vállalkozási célú rendelés vagy fogyasztói rendelés is? Utóbbinál a folyamatot és a szöveget is ehhez igazítani. Fogyasztói minőséget a tényleges jogviszony határoz meg. |
 | Szerződés | Nincs webes kosár vagy fizetés. | Az írásos ajánlat → vevői rendelés → kifejezett eladói elfogadás rendjének elfogadása; teljes ÁSZF átadása; levelezési archiválás, verziók és visszakereshetőség rögzítése. |
@@ -26,7 +26,7 @@
 ## Adatkezelési működés – a szöveg önmagában nem végrehajtás
 
 1. **Netlify-fiók és Forms:** a fiók szerződő személye, a hozzáférők, az értesítési címzett, a GDPR 28. cikk szerinti szerződés és az adattovábbítás garanciái ellenőrizendők. A forráskód megléte nem bizonyítja az értesítés kézbesítését vagy a fiókbeállításokat. Ez a feladat későbbi, külön fiókbeli ellenőrzést kíván; most nem történt Netlify-művelet.
-2. **Levelezés:** tisztázandó, hogy fogyasztói Gmail vagy vállalati konstrukció használatos. A Google saját tájékoztatása szerint fogyasztói Gmailnél nincs adatfeldolgozási megállapodás és nem adatfeldolgozóként jár el. Nem állítható automatikusan Google Workspace vagy elfogadott DPA. A valós konstrukcióhoz megfelelő szerződéses szerepet, jogalapot, szolgáltatóazonosítást és továbbítási garanciákat kell dokumentálni; szükség esetén vállalati levelezést kell választani.
+2. **Levelezés:** a felhasználó által megadott kapcsolati cím `info@retroterkep.hu`. A levelezési szolgáltató és az esetleges továbbítás még nem ismert. A doménes cím alapján nem feltételezhető Gmail, Google Workspace vagy más szolgáltató. A valós konstrukcióhoz megfelelő szerződéses szerepet, szolgáltatóazonosítást és továbbítási garanciákat kell dokumentálni.
 3. **Érdekmérlegelés:** céges kapcsolattartásnál és biztonsági naplózásnál dokumentálandó a konkrét jogos érdek, szükségesség, adatminimalizálás, érintetti elvárás, hatás és tiltakozás kezelése. A tervezet ennek elkészültét nem állítja.
 4. **Megőrzési javaslat:** lezárt, megrendeléssé nem váló ügy 6 hónap; szerződés bizonyításához szükséges iratok az érintett igény esedékességétől általában 5 év; számviteli bizonylatok legalább 8 év; fogyasztói panasz 3 év. A határidők indokát, kezdetét, kivételeit és végrehajtását az üzemeltetővel rögzíteni kell. Ne tartsa meg automatikusan a teljes grafikai állományt és minden levelet a számlák kötelező idejéig.
 5. **Törlési eljárás:** felelős és rendszeres felülvizsgálat kijelölése; törlés a Forms-felületen, értesítő levelekben, másolatokban és exportokban is. Szolgáltatói mentések és naplók kifutásának valós ideje még ismeretlen, ezért a dokumentumban sincs kitalált idő.
@@ -59,7 +59,7 @@ Ellenőrzés napja: **2026. december 4.** Elsődleges jogszabályok és hivatalo
 - Az ajánlatkérő POST-kérésben URL-kódolt mezőket küld a Netlify Forms felé, nem tölti fel a látványtervező képeit. A sikeroldal csak megfelelő HTTP-válasz után nyílik meg.
 - A designer helyi FileReader/canvas előnézetet készít; nincs saját fetch, süti vagy böngészőtárhely-mentés.
 - A főoldal saját kódjában nincs analitikai/hirdetési tag; a betűkészletek helyiek. A szolgáltatói fiók és az éles válaszok vizsgálata nem történt meg.
-- A logóváltozat URL-ben szerepel; az ajánlatkérő nem rendelési vagy fizetési felület. A valódi ajánlatár, fizetés, szállítás és vállalások egyedi megállapodást igényelnek.
+- A 04-es logó rögzített, a logóválasztó már eltávolítva; az ajánlatkérő nem rendelési vagy fizetési felület. A valódi ajánlatár, fizetés, szállítás és vállalások egyedi megállapodást igényelnek.
 
 ## Ennek a módosításnak az ellenőrzése
 
