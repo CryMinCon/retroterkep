@@ -16,7 +16,7 @@
 | Téma | Jelenlegi bizonyíték / nyitott kérdés | Véglegesítéshez szükséges lépés |
 | --- | --- | --- |
 | Eladó és adatkezelő | A honlapon FEDAR TRANS Kft.; nyilvános, nem hitelesített cégadat: FEDAR TRANS Szállítmányozási és Fuvarozási Kft., 6000 Kecskemét, Máriahegy tanya 41/D., 03-09-126888, 24752866-2-03. | Friss hivatalos cégadatok és az eladói/adatkezelői minőség megerősítése; cégbíróság és levelezési cím ellenőrzése. A forrásból nem állapítható meg a képviseleti jogosultság. |
-| Kapcsolat | Faragó Ernő, faragoerno60@gmail.com, +36 70 600 5790 szerepel az oldalon. | Panaszkezelési és adatvédelmi ügyintézés felelőse, elérhetőségek ellenőrzése. A kapcsolattartó nem automatikusan ügyvezető. |
+| Kapcsolat | Faragó Ernő, info@retroterkep.hu, +36 70 600 5790 szerepel az oldalon. | Panaszkezelési és adatvédelmi ügyintézés felelőse, elérhetőségek ellenőrzése. A kapcsolattartó nem automatikusan ügyvezető. |
 | Vevőkör | Céges reklámajándék, kötelező cégnévmező. Fogyasztók kiszolgálása nincs megerősítve. | Csak vállalkozási célú rendelés vagy fogyasztói rendelés is? Utóbbinál a folyamatot és a szöveget is ehhez igazítani. Fogyasztói minőséget a tényleges jogviszony határoz meg. |
 | Szerződés | Nincs webes kosár vagy fizetés. | Az írásos ajánlat → vevői rendelés → kifejezett eladói elfogadás rendjének elfogadása; teljes ÁSZF átadása; levelezési archiválás, verziók és visszakereshetőség rögzítése. |
 | Ár és teljesítés | Egyedi ajánlat; 500-as közös gyártási minimum; nincs igazolt fix szállítási/fizetési feltétel. | Fizetési mód, előleg, határidő, fuvarozó vagy személyes átadás; grafikai munka díja és módosítási kerete. Ezek lehetnek ajánlatonként egyediek, de szerződés előtt teljesen meg kell állapodni bennük. |

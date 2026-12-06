@@ -88,7 +88,7 @@ form.addEventListener('submit', async event => {
     `Alkalom: ${formData.get('occasion') || '–'}`,
     '', String(formData.get('message') || '')
   ].join('\n');
-  emailFallback.href = `mailto:faragoerno60@gmail.com?subject=${encodeURIComponent('Egyedi ajánlatkérés – retrótérkép.hu')}&body=${encodeURIComponent(emailBody)}`;
+  emailFallback.href = `mailto:info@retroterkep.hu?subject=${encodeURIComponent('Egyedi ajánlatkérés – retrótérkép.hu')}&body=${encodeURIComponent(emailBody)}`;
   sending = true;
   submit.disabled = true;
   submit.textContent = 'KÜLDÉS…';

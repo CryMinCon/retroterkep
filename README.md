@@ -18,7 +18,7 @@ A weboldal a `dist/` könyvtárban található. A `scripts/check.mjs` a helyi hi
 1. A Netlifyban importáld a `CryMinCon/retroterkep` repót, `main` ágról.
 2. Build command: `node scripts/check.mjs`. Publish directory: `dist`. A `netlify.toml` tartalmazza ezeket.
 3. A Forms résznél engedélyezd a form detection funkciót, majd indíts új deployt. A statikus HTML-ben deklarált űrlap neve `retroterkep-ajanlat`.
-4. Az űrlapértesítés címzettjét a Netlifyban állítsd `faragoerno60@gmail.com` címre. Ez nem állítható be pusztán az oldalon szereplő e-mail-címmel.
+4. Az űrlapértesítés címzettjét a Netlifyban állítsd `info@retroterkep.hu` címre. Ez nem állítható be pusztán az oldalon szereplő e-mail-címmel.
 5. A Netlify domainkezelésében add hozzá a `retroterkep.hu` és `www.retroterkep.hu` domaineket. Kizárólag a tényleges Netlify-projekt által visszaadott DNS-értékeket használd. A fő domain `retroterkep.hu`.
 6. Ellenőrizd a HTTPS-t és az űrlap feldolgozását.
 
