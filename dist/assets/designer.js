@@ -9,9 +9,9 @@ const fields = {
   phone: document.querySelector('#phone-preview')
 };
 const templates = {
-  transport: {slogan:'MESSZIRE VISZÜNK MINDENT.',services:'Fuvarozás\nLogisztika\nRaktározás',background:'#29255c',accent:'#ffe45c',text:'#ffffff'},
-  garage: {slogan:'A JÓ ÚT ITT KEZDŐDIK.',services:'Szerviz\nJavítás\nKarbantartás',background:'#ffe45c',accent:'#bb1c5c',text:'#29255c'},
-  anniversary: {slogan:'25 ÉVE EGYÜTT.',services:'Köszönjük a bizalmat!\nKözös utak, közös sikerek.',background:'#bb1c5c',accent:'#ffe45c',text:'#ffffff'}
+  transport: {background:'#29255c',accent:'#ffe45c',text:'#ffffff'},
+  garage: {background:'#ffe45c',accent:'#bb1c5c',text:'#29255c'},
+  anniversary: {background:'#bb1c5c',accent:'#ffe45c',text:'#ffffff'}
 };
 const initialValues = Object.fromEntries(Object.entries(fields).map(([key, input]) => [key, input.value]));
 let design = 'transport';
@@ -115,8 +115,6 @@ function render() {
 function setDesign(value) {
   if (!Object.hasOwn(templates,value)) return;
   design = value;
-  fields.slogan.value = templates[value].slogan;
-  fields.services.value = templates[value].services;
   document.querySelectorAll('button[data-design]').forEach(button => {
     const selected = button.dataset.design === value;
     button.classList.toggle('selected',selected); button.setAttribute('aria-pressed',String(selected));
