@@ -109,7 +109,7 @@ def scaled_map(v):
 base=Image.new('RGBA',(W,H),CREAM);d=ImageDraw.Draw(base);d.rectangle((0,0,W,6),fill=PINK)
 d.text((35,26),'RetroTérkép',font=font(32,True),fill=INK)
 d.text((375,26),'VÁLASSZ VÁROST. OLVASD LE A TÁVOLSÁGOT.',font=font(27,True),fill=INK)
-d.text((375,76),'A városnevek és kilométeradataik egyetlen betétlapon csúsznak',font=font(23),fill=MUTED)
+d.text((375,76),'A városnevek és kilométeradataik egyetlen 4-oldalas betétlapon csúsznak.',font=font(23),fill=MUTED)
 d.text((35,1152),'Az eredeti betétlap nyomtatott adatai · Minden kilométerablakban látható érték.',font=font(19),fill=MUTED)
 shadow=Image.new('RGBA',(W,H));sd=ImageDraw.Draw(shadow);sd.rounded_rectangle((PX+4,PY+8,PX+FW+11,PY+FH+11),radius=4,fill=(41,37,92,65));base=Image.alpha_composite(base,shadow.filter(ImageFilter.GaussianBlur(9)))
 # Focus includes the actual city label and its neighbouring aperture.
@@ -193,10 +193,10 @@ def frame(t):
  d.text((800,1075),phase,font=font(23,True),fill=CREAM,anchor='mm')
  return im.convert('RGB')
 def main():
- for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v7-{t}.jpg',quality=93)
- frame(14.2).save(OUT/'terkep-04-logo-v7.webp',quality=93,method=6)
+ for t in [0,.5,1.4,2.2,3,3.8,4.6,5.4,6.2,7,8.5,10.7,14.2,17.2,20.2,23.2,26.2,30.5]:frame(t).save(REVIEW/f'frame-v8-{t}.jpg',quality=93)
+ frame(14.2).save(OUT/'terkep-04-logo-v8.webp',quality=93,method=6)
  if '--stills' in sys.argv:return
- command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-04-logo-v7.mp4')]
+ command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-vcodec','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-an','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',str(OUT/'terkep-04-logo-v8.mp4')]
  process=subprocess.Popen(command,stdin=subprocess.PIPE)
  stationary_frames={}
  for i in range(DURATION*FPS):
@@ -207,6 +207,6 @@ def main():
   if i%125==0:print(f'{i}/{DURATION*FPS}',flush=True)
  process.stdin.close()
  if process.wait()!=0:raise RuntimeError('ffmpeg failed')
- print('Done:',OUT/'terkep-04-logo-v7.mp4',flush=True)
+ print('Done:',OUT/'terkep-04-logo-v8.mp4',flush=True)
 
 if __name__ == "__main__":main()

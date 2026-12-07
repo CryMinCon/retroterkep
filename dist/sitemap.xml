@@ -3,18 +3,18 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://retroterkep.hu/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://retroterkep.hu/mukodes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://retroterkep.hu/mukodes/terkep-04-logo-v7.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://retroterkep.hu/mukodes/terkep-04-logo-v8.webp</video:thumbnail_loc>
       <video:title>Így működik a távolságmutató térkép</video:title>
       <video:description>Indítsd el a bemutatót! A csúszó betétlap kilenc kiinduló városnevet mutat a földgömb nyílásában. Közben az összes kilométeradat ugyanazzal a lappal mozog a nyílások mögött. Kecskemétnél megállunk, majd a nagyító a városnevek mellett leolvasható számokat emeli ki.</video:description>
-      <video:content_loc>https://retroterkep.hu/mukodes/terkep-04-logo-v7.mp4</video:content_loc>
+      <video:content_loc>https://retroterkep.hu/mukodes/terkep-04-logo-v8.mp4</video:content_loc>
       <video:duration>34</video:duration>
-      <video:publication_date>2026-12-01T13:18:00Z</video:publication_date>
+      <video:publication_date>2026-12-07T14:46:51Z</video:publication_date>
     </video:video>
   </url>
 </urlset>
